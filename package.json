@@ -1,0 +1,8 @@
+{
+  "name": "streamgames",
+  "version": "0.2.0",
+  "description": "Mini-games for Twitch streamers and their viewers",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2", "express-session": "^1.18.0", "socket.io": "^4.7.5" }
+}
