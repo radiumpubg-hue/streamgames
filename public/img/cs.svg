@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a500"/><stop offset="1" stop-color="#2f3347"/></linearGradient></defs>
+<rect width="500" height="300" fill="url(#b)"/>
+<g stroke="#fff" opacity=".13" stroke-width="2"><path d="M0 75H500M0 150H500M0 225H500M125 0V300M250 0V300M375 0V300"/></g>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><circle cx="140" cy="150" r="58"/><path d="M140 70V104M140 196V230M60 150H94M186 150H220"/></g>
+<circle cx="140" cy="150" r="6" fill="#ff4f4f"/>
+<path d="M305 85h90v45a45 45 0 0 1-90 0z" fill="#ffd84d"/>
+<path d="M305 100h-22a22 22 0 0 0 24 34M395 100h22a22 22 0 0 1-24 34" fill="none" stroke="#ffd84d" stroke-width="9" stroke-linecap="round"/>
+<rect x="343" y="172" width="14" height="28" fill="#e6b800"/>
+<rect x="318" y="198" width="64" height="16" rx="6" fill="#ffd84d"/>
+<polygon points="350,98 357,114 374,116 361,128 365,145 350,136 335,145 339,128 326,116 343,114" fill="#2f3347" opacity=".35"/>
+</svg>

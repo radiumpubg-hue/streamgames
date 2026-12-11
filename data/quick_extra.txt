@@ -1,0 +1,104 @@
+# Формат: іконка^питання UK^питання EN^правильна~EN;неправильна1~EN;неправильна2~EN;неправильна3~EN
+# ПЕРШИЙ варіант завжди правильний, порядок перемішується автоматично під час гри.
+# Якщо переклад варіанта не потрібен (числа, назви), пиши без "~".
+## e
+🪐^Яка планета Сонячної системи має найбільше відомих супутників?^Which planet in the Solar System has the most known moons?^Сатурн~Saturn;Венера~Venus;Марс~Mars;Уран~Uranus
+💾^Скільки бітів в одному стандартному байті?^How many bits are in one byte?^8;4;16;32
+🌬️^Який газ становить близько 78% земної атмосфери?^Which gas makes up about 78% of Earth’s atmosphere?^Азот~Nitrogen;Кисень~Oxygen;Вуглекислий газ~Carbon dioxide;Аргон~Argon
+🏅^Який хімічний елемент має символ Au?^Which chemical element has the symbol Au?^Золото~Gold;Срібло~Silver;Алюміній~Aluminium;Аргон~Argon
+⚡^У якій одиниці вимірюють електричний опір?^What is the unit of electrical resistance?^Ом~Ohm;Вольт~Volt;Ампер~Ampere;Ват~Watt
+🏐^Скільки гравців виходить на поле в одній команді у класичному волейболі?^How many players per team are on the court in standard volleyball?^6;5;7;8
+☀️^Який вітамін синтезується в шкірі під дією ультрафіолету?^Which vitamin is synthesized in skin under UV light?^Вітамін D~Vitamin D;Вітамін C~Vitamin C;Вітамін A~Vitamin A;Вітамін E~Vitamin E
+🔊^Що вимірюють у децибелах?^What is measured in decibels?^Рівень звуку~Sound level;Температуру~Temperature;Яскравість~Brightness;Тиск~Pressure
+🌐^Яка мова розмітки є основою структури вебсторінок?^Which markup language structures web pages?^HTML;SQL;CSS;Bash
+🎹^Скільки клавіш має стандартне повне фортепіано?^How many keys does a standard full piano have?^88;76;61;104
+🌡️^Який метал за кімнатної температури (~20 °C) є рідиною?^Which metal is liquid at room temperature (~20 °C)?^Ртуть~Mercury;Цинк~Zinc;Олово~Tin;Магній~Magnesium
+🫀^Який орган людини виробляє жовч?^Which human organ produces bile?^Печінка~Liver;Шлунок~Stomach;Селезінка~Spleen;Підшлункова залоза~Pancreas
+⏱️^Скільки хвилин у 3,5 годинах?^How many minutes are in 3.5 hours?^210;180;240;195
+🏒^Який спорт використовує шайбу замість м’яча?^Which sport uses a puck instead of a ball?^Хокей на льоду~Ice hockey;Лакрос~Lacrosse;Гандбол~Handball;Регбі~Rugby
+🖥️^Що означає CPU у комп’ютері?^What does CPU mean in a computer?^Central Processing Unit;Core Power Unit;Cache Program Utility;Control Port User
+💎^Який хімічний елемент є основним у складі алмазу?^Which element primarily makes up diamond?^Вуглець~Carbon;Кремній~Silicon;Сірка~Sulfur;Бор~Boron
+🕛^Скільки секунд в одній добі?^How many seconds are in one day?^86 400;43 200;90 000;64 800
+💧^Який прилад вимірює вологість повітря?^Which instrument measures air humidity?^Гігрометр~Hygrometer;Анемометр~Anemometer;Барометр~Barometer;Люксметр~Lux meter
+🥑^Який фрукт традиційно є основою класичного гуакамоле?^Which fruit is the base of traditional guacamole?^Авокадо~Avocado;Манго~Mango;Лайм~Lime;Папая~Papaya
+🪐^Яка планета найближча до Сонця?^Which planet is closest to the Sun?^Меркурій~Mercury;Венера~Venus;Марс~Mars;Земля~Earth
+🎸^Скільки струн у стандартного укулеле (сопрано)?^How many strings does a standard soprano ukulele have?^4;3;6;8
+📧^Який протокол передає електронну пошту між серверами?^Which protocol transfers email between servers?^SMTP;FTP;DHCP;ARP
+🍋^Яка кислота надає лимонному соку кислого смаку?^Which acid gives lemon juice its sour taste?^Лимонна~Citric;Оцтова~Acetic;Молочна~Lactic;Соляна~Hydrochloric
+⚽^У якому виді спорту призначають штрафний удар з позначки 11 метрів (пенальті)?^In which sport is there a penalty kick taken from the 11-metre mark?^Футбол~Football;Баскетбол~Basketball;Волейбол~Volleyball;Теніс~Tennis
+📐^Скільки градусів становить прямий кут?^How many degrees is a right angle?^90°;45°;180°;360°
+🌱^Який газ рослини поглинають під час фотосинтезу?^Which gas do plants absorb during photosynthesis?^Вуглекислий газ~Carbon dioxide;Азот~Nitrogen;Водень~Hydrogen;Гелій~Helium
+🎨^Який колір виходить при змішуванні синього та жовтого у класичній палітрі?^Mixing blue and yellow produces which color?^Зелений~Green;Фіолетовий~Purple;Помаранчевий~Orange;Коричневий~Brown
+## m
+🌡️^Що вимірюють у кельвінах?^What is measured in kelvins?^Термодинамічну температуру~Thermodynamic temperature;Масу~Mass;Довжину~Length;Силу струму~Electric current
+📚^Яка структура даних працює за принципом LIFO (останнім прийшов — першим вийшов)?^Which data structure follows the LIFO principle?^Стек~Stack;Черга~Queue;Дерево~Tree;Граф~Graph
+⚛️^Який хімічний елемент має порядковий номер 1?^Which chemical element has atomic number 1?^Водень~Hydrogen;Гелій~Helium;Літій~Lithium;Неон~Neon
+💨^Який прилад використовують для вимірювання швидкості вітру?^Which instrument measures wind speed?^Анемометр~Anemometer;Термометр~Thermometer;Сейсмограф~Seismograph;Компас~Compass
+🍚^Яка крупа є основою традиційного італійського різотто?^Which grain is the base of traditional Italian risotto?^Рис (арборіо)~Rice (Arborio);Кускус~Couscous;Кіноа~Quinoa;Булгур~Bulgur
+⚽^Скільки гравців однієї команди одночасно на полі у класичному футболі?^How many players per team are on the pitch in standard football?^11;9;10;12
+🌍^Який шар атмосфери Землі містить основну частину озонового шару?^Which atmospheric layer holds most of the ozone layer?^Стратосфера~Stratosphere;Тропосфера~Troposphere;Мезосфера~Mesosphere;Термосфера~Thermosphere
+🗄️^Що означає SQL?^What does SQL stand for?^Structured Query Language;System Queue Language;Simple Quad Logic;Server Quality Link
+🔌^Який метал найчастіше використовують в електропроводці через високу провідність і прийнятну ціну?^Which metal is most widely used in electrical wiring?^Мідь~Copper;Срібло~Silver;Золото~Gold;Свинець~Lead
+⬡^Скільки сторін має правильний шестикутник?^How many sides does a regular hexagon have?^6;5;7;8
+💦^Який процес перетворює рідину на пару при температурі нижче кипіння?^What process turns liquid into vapor below the boiling point?^Випаровування~Evaporation;Сублімація~Sublimation;Конденсація~Condensation;Кристалізація~Crystallization
+🏊^У якому виді спорту є стиль «батерфляй»?^Which sport features the butterfly stroke?^Плавання~Swimming;Веслування~Rowing;Гімнастика~Gymnastics;Фехтування~Fencing
+💡^Яка одиниця вимірює потужність?^Which unit measures power?^Ват~Watt;Джоуль~Joule;Кулон~Coulomb;Тесла~Tesla
+🩸^Який білок переносить кисень в еритроцитах крові?^Which protein carries oxygen in red blood cells?^Гемоглобін~Hemoglobin;Колаген~Collagen;Кератин~Keratin;Інсулін~Insulin
+🌈^Скільки кольорів у веселці за традиційним поділом?^How many colors are in the traditional rainbow spectrum?^7;5;6;8
+📄^Яке розширення має стандартний файл простого неформатованого тексту?^Which file extension is standard for plain unformatted text?^.txt;.docx;.pdf;.mp4
+🪐^Яка планета відома своїми яскравими кільцями з льоду та каменю?^Which planet is famous for its bright rings of ice and rock?^Сатурн~Saturn;Уран~Uranus;Нептун~Neptune;Венера~Venus
+🍞^Який інгредієнт робить тісто пухким?^Which ingredient makes dough rise and become fluffy?^Дріжджі~Yeast;Цукор~Sugar;Сіль~Salt;Масло~Butter
+💾^Скільки байтів в одному кібібайті (KiB)?^How many bytes are in one kibibyte (KiB)?^1024;1000;512;2048
+🧠^Яка частина мозку відповідає за баланс і координацію рухів?^Which brain structure coordinates balance and movement?^Мозочок~Cerebellum;Гіпокамп~Hippocampus;Гіпоталамус~Hypothalamus;Мигдалина~Amygdala
+⚫^У якій грі традиційно використовують дошку 19×19?^Which board game is traditionally played on a 19×19 grid?^Ґо~Go;Шашки~Checkers;Нарди~Backgammon;Доміно~Dominoes
+🧂^Який хімічний символ має натрій?^What is the chemical symbol for sodium?^Na;So;Sd;K
+⏲️^Скільки триває один тайм у футболі?^How long is one half in football?^45 хв~45 min;30 хв~30 min;40 хв~40 min;60 хв~60 min
+🎈^Який негорючий газ використовують у повітряних кулях і дирижаблях?^Which non-flammable gas is used in balloons and airships?^Гелій~Helium;Водень~Hydrogen;Метан~Methane;Пропан~Propane
+💽^Яка пам’ять очищується при вимкненні живлення?^Which memory loses its data when the power is turned off?^Оперативна пам’ять (RAM)~RAM (random-access memory);SSD;HDD;ROM
+🟡^З якої частини рослини отримують спецію куркуму?^Which part of the plant does the spice turmeric come from?^Кореневище~Rhizome;Насіння~Seeds;Листя~Leaves;Кора~Bark
+🧊^Скільки ребер має куб?^How many edges does a cube have?^12;6;8;16
+🔋^Який прилад вимірює напругу в електричному колі?^Which instrument measures voltage in an electric circuit?^Вольтметр~Voltmeter;Амперметр~Ammeter;Омметр~Ohmmeter;Ватметр~Wattmeter
+🧊^Як називається перехід речовини з твердого стану одразу в газоподібний?^What is the transition from solid straight to gas called?^Сублімація~Sublimation;Плавлення~Melting;Кипіння~Boiling;Охолодження~Cooling
+🏹^Який вид спорту використовує лук і стріли?^Which sport uses a bow and arrows?^Стрільба з лука~Archery;Біатлон~Biathlon;Керлінг~Curling;Тріатлон~Triathlon
+🔒^Який порт за замовчуванням використовує HTTPS?^Which default port does HTTPS use?^443;21;22;80
+🧬^Який елемент є основою органічної хімії разом із воднем, киснем і азотом?^Which element is the foundation of organic chemistry, along with hydrogen, oxygen and nitrogen?^Вуглець~Carbon;Залізо~Iron;Кальцій~Calcium;Фосфор~Phosphorus
+⏱️^Скільки секунд у 5 хвилинах?^How many seconds are in 5 minutes?^300;250;350;400
+🥛^Яке бродіння використовують для виготовлення йогурту?^Which kind of fermentation is used to make yogurt?^Молочнокисле~Lactic acid;Дріжджове~Yeast;Оцтове~Acetic;Масляне~Butyric
+🏙️^Який тип мережі охоплює місто або великий кампус?^Which type of network covers a city or a large campus?^MAN;PAN;LAN;NFC
+💎^Який мінерал має найвищу твердість за шкалою Мооса (10)?^Which mineral has hardness 10 on the Mohs scale?^Алмаз~Diamond;Кварц~Quartz;Топаз~Topaz;Корунд~Corundum
+⚡^Яка одиниця вимірює енергію в системі СІ?^What is the SI unit of energy?^Джоуль~Joule;Ньютон~Newton;Паскаль~Pascal;Генрі~Henry
+🏀^Скільки гравців однієї команди одночасно на майданчику в баскетболі?^How many players per team are on the court in basketball?^5;4;6;7
+🍊^Який вітамін допомагає засвоювати залізо та підтримує імунітет?^Which vitamin aids iron absorption and supports immunity?^Вітамін C~Vitamin C;Вітамін K~Vitamin K;Вітамін B1~Vitamin B1;Вітамін D~Vitamin D
+🔗^Що таке API у програмуванні?^What is an API in programming?^Інтерфейс взаємодії програм~Application programming interface;Тип бази даних~A type of database;Формат стиснення~A compression format;Графічний драйвер~A graphics driver
+🪐^Яка планета обертається «лежачи на боці» (нахил осі близько 98°)?^Which planet rotates “on its side” (axial tilt of about 98°)?^Уран~Uranus;Марс~Mars;Юпітер~Jupiter;Меркурій~Mercury
+🍕^Який сир традиційно використовують для класичної піци Маргарита?^Which cheese is traditional on a Margherita pizza?^Моцарела~Mozzarella;Чеддер~Cheddar;Брі~Brie;Горгонзола~Gorgonzola
+🎾^Скільки гравців з кожного боку в одиночному матчі з тенісу?^How many players per side in a singles tennis match?^1;2;3;4
+⚛️^Який хімічний символ має калій?^What is the chemical symbol for potassium?^K;Po;Pt;P
+🧭^Який прилад показує напрямок на магнітну північ?^Which instrument points toward magnetic north?^Компас~Compass;Секстант~Sextant;Гіроскоп~Gyroscope;Тахометр~Tachometer
+🔗^Що означає URL?^What does URL stand for?^Uniform Resource Locator;Universal Routing Link;Unified Registry List;User Remote Login
+🧪^Який газ виділяється при реакції харчової соди з оцтом?^Which gas forms when baking soda reacts with vinegar?^Вуглекислий газ~Carbon dioxide;Кисень~Oxygen;Азот~Nitrogen;Водень~Hydrogen
+🕐^Скільки годин у двох повних добах?^How many hours are in two full days?^48;24;36;72
+🎿^Який вид спорту поєднує лижні перегони та стрільбу з гвинтівки?^Which sport combines cross-country skiing and rifle shooting?^Біатлон~Biathlon;Скелетон~Skeleton;Фристайл~Freestyle;Сноубординг~Snowboarding
+🌿^Яка частина рослини зазвичай відповідає за фотосинтез?^Which plant organ typically performs photosynthesis?^Листок~Leaf;Корінь~Root;Насінина~Seed;Бульба~Tuber
+🔐^Який протокол використовують для захищеного віддаленого доступу до терміналу сервера?^Which protocol provides secure remote terminal access to a server?^SSH;Telnet;HTTP;SNMP
+🔩^Який метал використовують для цинкування сталі, щоб захистити її від корозії?^Which metal is used to coat steel in galvanizing to protect it from corrosion?^Цинк~Zinc;Свинець~Lead;Нікель~Nickel;Хром~Chromium
+🕐^Скільки хвилин в одній годині?^How many minutes are in one hour?^60;50;90;100
+🥔^Яка речовина є основним запасним вуглеводом у картоплі?^What is the main carbohydrate reserve in potatoes?^Крохмаль~Starch;Целюлоза~Cellulose;Сахароза~Sucrose;Лактоза~Lactose
+💽^Яка пам’ять зберігає дані без живлення?^Which memory retains data without power?^Flash-пам’ять~Flash memory;SRAM;DRAM;Регістр процесора~CPU register
+🫧^Який елемент має символ O?^Which element has the symbol O?^Кисень~Oxygen;Олово~Tin;Осмій~Osmium;Золото~Gold
+♟️^У якій грі використовують дошку з 64 клітинок, що чергують світлий і темний колір?^Which game uses an 8×8 board with 64 squares?^Шахи~Chess;Доміно~Dominoes;Маджонг~Mahjong;Бінго~Bingo
+🌡️^Яка одиниця вимірює тиск у системі СІ?^What is the SI unit of pressure?^Паскаль~Pascal;Бар~Bar;Торр~Torr;Атмосфера~Atmosphere
+🌬️^Який газ становить близько 21% сухого повітря біля поверхні Землі?^Which gas makes up roughly 21% of dry air near Earth’s surface?^Кисень~Oxygen;Аргон~Argon;Азот~Nitrogen;Неон~Neon
+🌐^Що таке DNS у мережах?^What is DNS in networking?^Система доменних імен (перетворює імена на IP)~Domain Name System (turns names into IPs);Протокол шифрування~An encryption protocol;Тип кабелю~A cable type;Кеш браузера~A browser cache
+🍌^Який фрукт у ботаніці є ягодою (хоча в побуті його називають інакше)?^Which everyday fruit is botanically a berry?^Банан~Banana;Полуниця~Strawberry;Малина~Raspberry;Вишня~Cherry
+📅^Скільки днів у червні?^How many days are in June?^30;28;29;31
+🧲^Який хімічний символ має залізо?^What is the chemical symbol for iron?^Fe;Ir;In;Fr
+⚾^Який вид спорту має 9 інінгів у стандартній грі?^Which sport features 9 innings in a standard game?^Бейсбол~Baseball;Крикет~Cricket;Поло~Polo;Сквош~Squash
+🍟^Який прилад готує їжу за допомогою гарячого повітря, що циркулює?^Which appliance cooks food with circulating hot air?^Аерогриль (конвекція)~Air fryer (convection);Пароварка~Steamer;Фритюрниця з олією~Oil deep fryer;Тостер~Toaster
+</>^Який символ ставлять на початку закриваючого тега в HTML (після знака <)?^Which character starts a closing tag in HTML (after the < sign)?^/;\;|;#
+📆^Скільки місяців у календарному році?^How many months are in a calendar year?^12;10;11;13
+🥈^Який метал має найвищу електропровідність серед усіх металів?^Which metal has the highest electrical conductivity?^Срібло~Silver;Мідь~Copper;Золото~Gold;Алюміній~Aluminium
+💡^Який прилад вимірює освітленість?^Which instrument measures illuminance?^Люксметр~Lux meter;Хронометр~Chronometer;Манометр~Manometer;Шумомір~Sound level meter
+🥣^Яка крупа є основою традиційної вівсянки?^Which grain makes traditional oatmeal?^Овес~Oats;Ячмінь~Barley;Жито~Rye;Просо~Millet
+📐^Скільки градусів у розгорнутому куті?^How many degrees are in a straight angle?^180°;90°;120°;270°
+🎮^Який компонент комп’ютера виводить зображення на монітор?^Which computer component drives the video output to a display?^Відеокарта (або інтегрована графіка)~Graphics card (or integrated graphics);Блок живлення~Power supply;Кулер~Cooler;Мережева карта~Network card
