@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Dantes1654">
+<title>ЗГРАЯ</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <div></div>
+  <div class="right"><div id="userbox"></div><div class="lang"><button data-lang="uk">UA</button><button data-lang="en">EN</button></div></div>
+</div>
+
+<div class="hero">
+  <img class="hero-logo" src="logo.svg" alt="">
+  <h1 class="wm"></h1>
+  <p class="tagline" data-i18n="tagline"></p>
+  <div class="chips"><span data-i18n="chip1"></span><span data-i18n="chip2"></span><span data-i18n="chip3"></span></div>
+</div>
+
+<div class="card" id="loginCard" style="display:none">
+  <h2 data-i18n="loginTitle"></h2>
+  <p class="muted" id="loginHint"></p>
+  <a class="btn twitch" id="twitchBtn" href="#" data-i18n="loginTwitch"></a>
+  <p class="muted center" id="notConf" data-i18n="notConfigured" style="display:none"></p>
+  <p class="error" id="loginError"></p>
+  <div id="devBox" style="display:none">
+    <div class="divider" data-i18n="devLoginTitle"></div>
+    <input id="devName" maxlength="16" autocomplete="off" data-i18n-ph="devLoginName">
+    <button class="btn alt" id="devBtn" data-i18n="devLoginBtn"></button>
+  </div>
+</div>
+
+<div class="card" id="joinCard" style="display:none">
+  <h2 data-i18n="joinTitle"></h2>
+  <input id="code" maxlength="4" autocomplete="off" data-i18n-ph="roomCode">
+  <button class="btn" id="joinBtn" data-i18n="join"></button>
+</div>
+
+<h2 class="section-title" data-i18n="gamesTitle"></h2>
+<p class="section-hint" data-i18n="gamesHint"></p>
+<div class="games" id="games"></div>
+
+<footer class="footer"><span data-i18n="authorBy"></span> <b>Dantes1654</b></footer>
+
+<script src="i18n.js"></script>
+<script src="games.js"></script>
+<script src="auth.js"></script>
+<script src="sound.js"></script>
+<script src="report.js"></script>
+<script>
+const params = new URLSearchParams(location.search);
+const ret = params.get('return') || '';
+let me = null, cfg = { twitch: false, dev: false };
+
+function renderLoginText() {
+  const key = ret ? 'needLogin' : 'loginHint';
+  document.getElementById('loginHint').textContent = t(key);
+  document.getElementById('loginError').textContent = params.get('error') === 'login' ? t('loginFailed') : '';
+}
+
+function renderGames() {
+  const box = document.getElementById('games');
+  box.innerHTML = '';
+  GAMES.forEach(g => {
+    const txt = g[lang];
+    const card = document.createElement('div');
+    card.className = 'game';
+    card.style.setProperty('--glow', g.colors[0]);
+
+    const art = gameArt(g);
+    const badge = document.createElement('span'); badge.className = 'badge'; badge.textContent = t(g.kind) + ' · ' + g.min + ' ' + t('minutes'); art.appendChild(badge);
+    card.appendChild(art);
+
+    const info = document.createElement('span');
+    info.className = 'info'; info.tabIndex = 0; info.textContent = '?';
+    const tip = document.createElement('span'); tip.className = 'tip';
+    const tb = document.createElement('b'); tb.textContent = txt.name;
+    tip.appendChild(tb); tip.appendChild(document.createElement('br')); tip.appendChild(document.createTextNode(txt.desc));
+    info.appendChild(tip);
+    info.addEventListener('click', (e) => { e.stopPropagation(); const open = info.classList.contains('open'); document.querySelectorAll('.info.open').forEach(i => i.classList.remove('open')); if (!open) info.classList.add('open'); });
+    card.appendChild(info);
+
+    const body = document.createElement('div'); body.className = 'body';
+    const h = document.createElement('h3'); h.textContent = txt.name; body.appendChild(h);
+    const meta = document.createElement('div'); meta.className = 'meta'; meta.textContent = '⏱ ' + g.min + ' ' + t('minutes'); body.appendChild(meta);
+    let btn;
+    if (g.dev) { btn = document.createElement('button'); btn.className = 'btn small disabled'; btn.disabled = true; btn.textContent = '🛠 ' + t('inDev'); }
+    else if (me) { btn = document.createElement('a'); btn.className = 'btn small'; btn.href = 'host.html?game=' + g.id; btn.textContent = t('createRoom'); }
+    else { btn = document.createElement('button'); btn.className = 'btn small disabled'; btn.disabled = true; btn.textContent = t('loginFirst'); }
+    body.appendChild(btn);
+    card.appendChild(body);
+    box.appendChild(card);
+  });
+}
+document.addEventListener('click', () => document.querySelectorAll('.info.open').forEach(i => i.classList.remove('open')));
+
+window.onLangChange = () => { renderLoginText(); renderGames(); };
+Sound.music('menu');
+
+(async () => {
+  cfg = await loadConfig();
+  me = await loadMe();
+  renderUserbox(me);
+  document.getElementById('loginCard').style.display = me ? 'none' : 'block';
+  document.getElementById('joinCard').style.display = me ? 'block' : 'none';
+
+  const tb = document.getElementById('twitchBtn');
+  if (cfg.twitch) tb.href = '/auth/twitch?return=' + encodeURIComponent(ret || '/');
+  else { tb.classList.add('disabled'); tb.removeAttribute('href'); document.getElementById('notConf').style.display = 'block'; }
+  document.getElementById('devBox').style.display = cfg.dev ? 'block' : 'none';
+
+  const pre = params.get('room'); if (pre) document.getElementById('code').value = pre.toUpperCase();
+  renderLoginText(); renderGames();
+})();
+
+document.getElementById('devBtn').addEventListener('click', async () => {
+  const name = document.getElementById('devName').value.trim();
+  if (!name) return;
+  await fetch('/auth/dev', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name }) });
+  location.href = ret || 'index.html';
+});
+document.getElementById('joinBtn').addEventListener('click', () => {
+  const code = document.getElementById('code').value.trim().toUpperCase();
+  if (code.length === 4) location.href = 'play.html?room=' + encodeURIComponent(code);
+});
+</script>
+</body>
+</html>
