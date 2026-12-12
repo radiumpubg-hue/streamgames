@@ -1,8 +1,10 @@
 // Рушій вікторини («Хто швидше» і CS-вікторина). Уся логіка тут, на сервері:
 // клієнти лише показують стан і надсилають відповіді.
 const banks = require('./data/questions');
+const { pickFresh } = require('./fresh');
+Object.values(banks).forEach(b => b.forEach((q, i) => { q.id = i; }));   // номер питання в банку: за ним пам'ятаємо, що вже було
 
-const COUNTDOWN_MS = 3500;
+const COUNTDOWN_MS = 12000;   // перед першим питанням показуємо правила гри (стример може пропустити кнопкою «Далі»)
 const REVEAL_MS = parseInt(process.env.QUIZ_REVEAL_MS) || 6500;
 
 function shuffle(a) {
@@ -48,9 +50,10 @@ module.exports = function createQuiz(io) {
     if (!room.players.length) return { error: 'no_players' };
 
     const diff = ['all', 'e', 'm', 'h'].includes(s.difficulty) ? s.difficulty : 'all';
-    const pool = shuffle(bank.filter(q => diff === 'all' || q.d === diff));
+    const pool = bank.filter(q => diff === 'all' || q.d === diff);
     const total = Math.min(clamp(s.count, 3, 20, 10), pool.length);
-    const questions = pool.slice(0, total).map(q => {
+    // питання, які вже були у цього стримера, не повторюються, поки не закінчиться весь банк
+    const questions = pickFresh(room, s.bank || room.game, pool, total, q => q.id).map(q => {
       const order = shuffle([0, 1, 2, 3]);                      // перемішуємо варіанти
       return { q: q.q, o: order.map(i => q.o[i]), a: order.indexOf(q.a), ic: q.ic, img: q.img };
     });

@@ -7,6 +7,7 @@ const path = require('path');
 const { Server } = require('socket.io');
 const quizFactory = require('./quiz');
 const partyFactory = require('./party');
+const { seenFor } = require('./fresh');
 
 // ---------- Налаштування (config.json, або змінні середовища на хостингу) ----------
 const cfg = { twitchClientId: '', twitchClientSecret: '', baseUrl: 'http://localhost:3000', devMode: false, sessionSecret: 'change-me', reportUrl: '', reportSecret: '' };
@@ -191,11 +192,8 @@ function makeCode() {
   return code;
 }
 
-function playersOf(room) {
-  return room.players.map(p => ({ id: p.id, name: p.name, avatar: p.avatar, bot: !!p.bot }));
-}
 function metaOf(room, code) {
-  return { code, game: room.game, hideCode: !!room.hideCode, playing: !!room.run, hostAway: !!room.hostAway };
+  return { code, game: room.game, hideCode: !!room.hideCode, playing: !!room.run, hostAway: !!room.hostAway, hostPlays: !!room.hostPlays };
 }
 function sendMeta(code) {
   const room = rooms[code];
@@ -205,7 +203,7 @@ function sendMeta(code) {
 function sendPlayers(code) {
   const room = rooms[code];
   if (!room) return;
-  io.to(code).emit('room:players', room.players.map(p => ({ id: p.id, name: p.name, avatar: p.avatar, bot: !!p.bot })));
+  io.to(code).emit('room:players', room.players.map(p => ({ id: p.id, name: p.name, avatar: p.avatar, bot: !!p.bot, host: p.id === room.hostUserId })));
 }
 
 function closeRoom(code) {
@@ -247,7 +245,7 @@ io.on('connection', (socket) => {
     }
 
     const code = makeCode();
-    rooms[code] = { host: socket.id, hostUserId: user.id, hostAway: false, closeTimer: null, game, players: [], botCount: 0, hideCode: true, run: null };
+    rooms[code] = { host: socket.id, hostUserId: user.id, hostAway: false, hostPlays: false, closeTimer: null, game, players: [], botCount: 0, hideCode: true, run: null, seen: seenFor(user.id) };
     socket.data.room = code;
     socket.data.isHost = true;
     socket.join(code);
@@ -261,6 +259,8 @@ io.on('connection', (socket) => {
     const code = String((data && data.code) || '').toUpperCase().trim();
     const room = rooms[code];
     if (!room) return cb({ error: 'no_room' });
+    // Стример обрав «Тільки дивлюсь»: зі свого акаунта в свою кімнату як гравець він не заходить
+    if (user.id === room.hostUserId && !room.hostPlays) return cb({ error: 'host_watch' });
     // Той самий акаунт зайшов вдруге (оновив сторінку): замінюємо старе з'єднання
     room.players = room.players.filter(p => p.id !== user.id);
     if (room.players.length >= 50) return cb({ error: 'room_full' });
@@ -281,6 +281,21 @@ io.on('connection', (socket) => {
     if (!socket.data.isHost) return;
     closeRoom(socket.data.room);
     if (typeof cb === 'function') cb();
+  });
+  // Стример обирає: грає сам чи лише дивиться (міняти можна тільки в лобі, поки гра не почалась)
+  socket.on('host:setPlay', (v) => {
+    const r = hostRoom();
+    if (!r || r.run) return;
+    r.hostPlays = !!v;
+    if (!r.hostPlays) {
+      const me = r.players.find(p => p.id === r.hostUserId);
+      if (me) {
+        r.players = r.players.filter(p => p.id !== r.hostUserId);
+        if (me.sid) io.to(me.sid).emit('room:hostwatch');
+        sendPlayers(socket.data.room);
+      }
+    }
+    sendMeta(socket.data.room);
   });
   socket.on('host:setCodeHidden', (v) => { const r = hostRoom(); if (r) { r.hideCode = !!v; sendMeta(socket.data.room); } });
   socket.on('host:start', (data, cb) => {

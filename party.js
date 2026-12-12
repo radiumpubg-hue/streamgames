@@ -3,12 +3,14 @@
 // Кожен гравець отримує свій «погляд» на стан (view), бо дещо секретне: слово художника, попереднє речення тощо.
 const data = require('./data/other_modes');
 const WORDS = require('./data/words');
+const { pickFresh } = require('./fresh');
 
 const MIN = { sort: 1, story: 2, meme: 3, draw: 2, night: 1 };      // мінімум гравців
 const NIGHT_OK = ['quick', 'cs', 'sort', 'story', 'meme', 'draw'];  // що можна поставити у «Вечір ігор»
 const NIGHT_N = { quick: 6, cs: 6, sort: 4, story: 3, meme: 3, draw: 3 }; // раундів на гру у вечорі
 const PLACE = [10, 7, 5, 3, 2, 1];                                  // очки за місце у «Вечорі ігор»
-const COUNTDOWN = 3500, REVEAL = 6500;
+const INTRO = { sort: 14000, story: 16000, meme: 16000, draw: 16000 };   // скільки показуємо правила перед грою
+const COUNTDOWN = 12000, REVEAL = 6500;
 
 const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const clamp = (n, lo, hi, d) => { n = parseInt(n); return isNaN(n) ? d : Math.min(Math.max(n, lo), hi); };
@@ -115,7 +117,7 @@ module.exports = function createParty(io, quiz, devGames) {
     room.players.forEach(p => { room.run.names[p.id] = p.name; });
     const err = ENG[kind].init(room, s || {});
     if (err) { room.run = null; return { error: err }; }
-    setPhase(code, room, 'countdown', COUNTDOWN, () => ENG[kind].next(code, room));
+    setPhase(code, room, 'countdown', INTRO[kind] || COUNTDOWN, () => ENG[kind].next(code, room));
     return { ok: true };
   }
 
@@ -125,7 +127,7 @@ module.exports = function createParty(io, quiz, devGames) {
       const run = room.run;
       run.total = Math.min(clamp(s.count, 3, 15, 6), data.sort.length);
       run.seconds = clamp(s.seconds, 10, 90, 30);
-      run.sets = shuffle(data.sort.slice()).slice(0, run.total);
+      run.sets = pickFresh(room, 'sort', data.sort, run.total, x => x.c.uk);   // без повторів, поки не закінчаться всі набори
     },
     next(code, room) {
       const run = room.run;
@@ -185,7 +187,7 @@ module.exports = function createParty(io, quiz, devGames) {
       run.ids = list; run.N = N;
       run.total = Math.min(clamp(s.count, 2, 6, 4), N);                          // кількість кіл дописування
       run.seconds = clamp(s.seconds, 20, 120, 45);
-      const op = shuffle(data.story.slice());
+      const op = pickFresh(room, 'story', data.story, Math.max(1, Math.min(N, data.story.length)), x => x.text.uk);
       run.stories = list.map((id, i) => ({ starter: id, opening: op[i % op.length].text, parts: [] }));
     },
     holder(run, s) { return run.ids[(s + run.idx) % run.N]; },
@@ -272,7 +274,7 @@ module.exports = function createParty(io, quiz, devGames) {
       const run = room.run;
       run.total = Math.min(clamp(s.count, 2, 10, 5), data.meme.length);
       run.seconds = clamp(s.seconds, 20, 90, 45);
-      run.memes = shuffle(data.meme.slice()).slice(0, run.total);
+      run.memes = pickFresh(room, 'meme', data.meme, run.total, x => x.n);
     },
     next(code, room) {
       const run = room.run;
@@ -333,7 +335,7 @@ module.exports = function createParty(io, quiz, devGames) {
       run.total = clamp(s.count, 2, 12, Math.min(real.length, 6));
       run.endOn = s.end === 'first' ? 'first' : 'all';                           // коли завершувати раунд: коли вгадали всі або щойно вгадав перший
       run.seconds = clamp(s.seconds, 30, 120, 60);
-      run.words = shuffle(WORDS.slice());
+      run.words = pickFresh(room, 'draw', WORDS, Math.max(run.total, 1), w => w.uk);
       run.ops = [];
     },
     next(code, room) {
