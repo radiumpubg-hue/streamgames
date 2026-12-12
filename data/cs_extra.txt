@@ -1,161 +1,34 @@
-# Формат: іконка^питання UK^питання EN^правильна~EN;неправильна1~EN;неправильна2~EN;неправильна3~EN
-# ПЕРШИЙ варіант завжди правильний, порядок перемішується автоматично під час гри.
-## e
-🗺️^Схема карти з плентами A та B і центральним мідом. Яка це карта?^A map layout with bomb sites A and B and a central mid. Which map?^Dust II;Nuke;Office;Vertigo
-🔫^Яка гвинтівка сторони T найчастіше вбиває в голову одним пострілом навіть у шоломі?^Which T-side rifle usually one-taps to the head even through a helmet?^AK-47;Galil AR;FAMAS;MP9
-🔫^Яка гвинтівка сторони CT має режим короткої черги з 3 пострілів?^Which CT-side rifle has a 3-round burst mode?^FAMAS;AUG;SSG 08;MAC-10
-🐉^Золотисто-зелений скін для снайперської гвинтівки з драконом. Який це скін?^A gold-and-green sniper rifle skin with a dragon. Which skin?^AWP | Dragon Lore;AWP | Asiimov;AWP | Hyper Beast;AWP | Safari Mesh
-💣^Скільки секунд за замовчуванням горить таймер бомби C4 у змагальному режимі CS2?^What is the default C4 bomb timer in competitive CS2?^40 сек~40 sec;35 сек~35 sec;45 сек~45 sec;50 сек~50 sec
-💨^Яка граната створює хмару диму, що перекриває лінію огляду?^Which grenade creates a smoke cloud that blocks line of sight?^Smoke Grenade;Flashbang;HE Grenade;Decoy Grenade
-💥^Яка граната засліплює гравців яскравим спалахом?^Which grenade blinds players with a bright flash?^Flashbang;Smoke Grenade;Molotov;HE Grenade
-💰^Скільки грошей за замовчуванням отримує кожен гравець на старті першого раунду в змагальному матчі?^How much starting money does each player get in the first round of a competitive match?^$800;$500;$1000;$1400
-☢️^На карті є верхній і нижній пленти, розташовані один над одним. Яка це карта?^On this map the bomb sites are stacked one above the other. Which map?^Nuke;Mirage;Inferno;Overpass
-🔫^Як називається стартовий пістолет сторони T?^What is the default starting pistol of the T side?^Glock-18;USP-S;P250;Five-SeveN
-🔇^Який стартовий пістолет CT має глушник за замовчуванням?^Which default CT pistol comes with a silencer attached?^USP-S;P2000;Desert Eagle;Dual Berettas
-🔧^Скільки секунд триває знешкодження бомби без набору сапера (Defuse Kit)?^How long does defusing take without a Defuse Kit?^10 сек~10 sec;5 сек~5 sec;7 сек~7 sec;12 сек~12 sec
-🔧^Скільки секунд триває знешкодження бомби з набором сапера?^How long does defusing take with a Defuse Kit?^5 сек~5 sec;3 сек~3 sec;6 сек~6 sec;8 сек~8 sec
-🤖^Біло-помаранчево-чорний науково-фантастичний скін на AWP. Який це скін?^A white, orange and black sci-fi AWP skin. Which skin?^AWP | Asiimov;AWP | Printstream;AWP | Graphite;AWP | Atheris
-🍌^Карта з «бананом», квартирами (Apps) та арками. Яка це карта?^A map featuring Banana, Apartments and Arches. Which map?^Inferno;Train;Ancient;Vertigo
-🔥^Яка запальна граната доступна лише стороні CT?^Which incendiary grenade is exclusive to the CT side?^Incendiary Grenade;Molotov;HE Grenade;Smoke Grenade
-🎯^Як називають ситуацію, коли один гравець залишається проти кількох суперників?^What is it called when one player is left against several opponents?^Клатч~Clutch;Ейс~Ace;Фейк~Fake;Буст~Boost
-🏆^Що означає термін ACE у раунді?^What does the term ACE mean in a round?^Один гравець убив усіх п’ятьох суперників~One player killed all five opponents;Перемога без втрат~A win with no losses;Знешкодження на останній секунді~A defuse on the last second;П’ять хедшотів поспіль~Five headshots in a row
-💥^Яка зброя в магазині коштує $5200?^Which weapon in the buy menu costs $5200?^M249;Negev;MAG-7;Nova
-🏜️^Карта з палацом (Palace), вікном на міді та плентом A зі сходами. Яка це карта?^A map with Palace, Window in mid and an A site with Stairs. Which map?^Mirage;Anubis;Overpass;Cobblestone
-🏆^Який турнір став першим мейджором у Counter-Strike 2?^Which event was the first Counter-Strike 2 Major?^PGL Major Copenhagen 2024;BLAST.tv Paris Major 2023;ESL One Cologne 2016;ELEAGUE Boston 2018
-🔫^Який помповий дробовик доступний обом сторонам?^Which pump-action shotgun is available to both sides?^Nova;MAG-7;Sawed-Off;Glock-18
-🖤^Чорний матовий скін на AK-47 без зайвих малюнків. Який це скін?^A clean matte-black AK-47 skin. Which skin?^AK-47 | Slate;AK-47 | Redline;AK-47 | Bloodsport;AK-47 | Aquamarine Revenge
-⌨️^Яка клавіша за замовчуванням відкриває меню закупівлі зброї?^Which key opens the buy menu by default?^B;E;Tab;Q
-🏗️^Карта на вершині недобудованого хмарочоса з риштуваннями. Яка це карта?^A map set atop an unfinished skyscraper with scaffolding. Which map?^Vertigo;Cache;Train;Dust II
-🎭^Яка граната імітує звуки пострілів?^Which grenade imitates gunfire sounds?^Decoy Grenade;Flashbang;Smoke Grenade;HE Grenade
-📡^Що зазвичай показує радар у кутку екрана?^What does the radar in the corner of the screen usually show?^Позиції союзників і виявлених суперників~Positions of teammates and spotted enemies;Баланс гравців~Player balance;Ціни зброї~Weapon prices;Ліміт патронів~Ammo limit
-🤖^Який скін на M4A4 відомий футуристичним біло-помаранчево-чорним дизайном?^Which M4A4 skin is known for its futuristic white, orange and black design?^M4A4 | Asiimov;M4A4 | Buzz Kill;M4A4 | Temukau;M4A4 | Howl
-🔫^Який швидкий пістолет-кулемет сторони T часто використовують у рашах?^Which fast T-side SMG is often used in rushes?^MAC-10;MP5-SD;P90;UMP-45
-💸^Що таке ECO-раунд?^What is an ECO round?^Економія грошей з мінімальною закупівлею~Saving money with minimal purchases;Раунд лише з ножами~A knife-only round;Раунд без гранат~A round without grenades;Останній раунд половини~The last round of a half
-🌉^Карта з водним каналом, тунелем і парковою зоною. Яка це карта?^A map with a canal, a tunnel and a park area. Which map?^Overpass;Anubis;Mirage;Nuke
-🔪^Який ніж у CS відомий вигнутим лезом, схожим на кіготь хижака?^Which CS knife is known for a curved, claw-like blade?^Karambit;Huntsman Knife;Gut Knife;Falchion Knife
-⚠️^Що зазвичай відбувається при влучанні у союзника в змагальному режимі (friendly fire)?^What usually happens when you shoot a teammate in competitive mode (friendly fire)?^Наноситься шкода, часто зі штрафами~Damage is dealt, often with penalties;Куля проходить наскрізь без шкоди~The bullet passes through harmlessly;Миттєвий бан за один постріл~An instant ban for one shot;Союзник лікується~The teammate is healed
-🎯^Яка снайперська гвинтівка має високу шкоду та приціл із двома рівнями зуму?^Which sniper rifle has high damage and a scope with two zoom levels?^AWP;SSG 08;SCAR-20;G3SG1
+## q Хто зайвий серед цих представників Counter-Strike?~Who is the odd one out among these Counter-Strike figures?
 ## m
-👤^Історія команд: Team Spirit Academy → Team Spirit (прорив 2024 року). Хто цей гравець?^Career: Team Spirit Academy → Team Spirit (2024 breakout star). Who is it?^donk;sh1ro;zont1x;magixx
-🐝^Мінімалістична чорно-жовта емблема з бджолою. Яка це команда?^A minimalist black-and-yellow emblem with a bee. Which team?^Team Vitality;G2 Esports;MOUZ;Astralis
-🏺^Карта в давньоєгипетському стилі з плентами A і B. Яка це карта?^A map in an ancient Egyptian setting with sites A and B. Which map?^Anubis;Ancient;Dust II;Inferno
-🔴^Червоно-чорний візерунок на автоматі сторони T. Який це скін?^A red-and-black pattern on a T-side rifle. Which skin?^AK-47 | Redline;AK-47 | Slate;AK-47 | Bloodsport;AK-47 | Frontside Misty
-👤^Історія команд: mousesports / MOUZ → G2 Esports (зірковий рифлер із Північної Македонії). Хто цей гравець?^Career: mousesports / MOUZ → G2 Esports (star rifler from North Macedonia). Who is it?^NiKo;huNter-;Twistzz;ropz
-🏆^Червоно-чорна емблема команди, яка виграла PGL Major Antwerp 2022. Яка це команда?^A red-and-black emblem of the PGL Major Antwerp 2022 winners. Which team?^FaZe Clan;Heroic;ENCE;Cloud9
-🌴^Карта в стародавньому храмі в джунглях з Cave і Donut. Яка це карта?^An ancient jungle temple map with Cave and Donut. Which map?^Ancient;Anubis;Mirage;Overpass
-🎯^Фіолетово-біло-чорний скін у нуарному стилі на AWP. Який це скін?^A purple, white and black noir-style AWP skin. Which skin?^AWP | Neo-Noir;AWP | Oni Taiji;AWP | Fever Dream;AWP | Wildfire
-🔫^Який пістолет відомий потужним пострілом у голову і часто використовується для хедшотів?^Which pistol is famous for powerful headshots?^Desert Eagle;P250;CZ75-Auto;R8 Revolver
-💰^Що означає FORCE BUY?^What does FORCE BUY mean?^Закупівля за залишок грошей замість повної економії~Buying with whatever money you have instead of saving;Покупка лише гранат~Buying only grenades;Вихід із матчу~Leaving the match;Зміна сторони~Switching sides
-🤖^Який скін на M4A1-S має мінімалістичний чорно-білий футуристичний дизайн?^Which M4A1-S skin has a minimalist black-and-white futuristic look?^M4A1-S | Printstream;M4A1-S | Golden Coil;M4A1-S | Decimator;M4A1-S | Hyper Beast
-👤^Історія команд: Gambit Esports → Cloud9 → Team Spirit (відомий AWPer). Хто цей гравець?^Career: Gambit Esports → Cloud9 → Team Spirit (renowned AWPer). Who is it?^sh1ro;electroNic;Ax1Le;Perfecto
-🚂^Карта з вантажними вагонами, залізничними коліями і плентами A та B. Яка це карта?^A map with freight train cars and sites A and B. Which map?^Train;Nuke;Cache;Vertigo
-🎭^Що таке «фейк» (fake) у раунді?^What is a fake in a round?^Імітація атаки на один плент із переходом на інший~Pretending to attack one site, then going to the other;Фальшивий скін~A fake skin;Гра без звуку~Playing without sound;Пауза в матчі~A pause in the match
-🏁^Яскравий червоно-біло-чорний спортивний скін на AK-47. Який це скін?^A bold red, white and black motorsport AK-47 skin. Which skin?^AK-47 | Bloodsport;AK-47 | Empress;AK-47 | Wild Lotus;AK-47 | Jaguar
-🔴^Червоно-біла емблема данської організації, що домінувала на мейджорах наприкінці 2010-х. Яка це команда?^The red-and-white emblem of a Danish org that dominated Majors in the late 2010s. Which team?^Astralis;North;Heroic;Tricked
-🔫^Яка снайперська гвинтівка легша за AWP і дозволяє швидше рухатися?^Which sniper rifle is lighter than the AWP and lets you move faster?^SSG 08;SCAR-20;G3SG1;AWP
-🧗^Що означає «буст» у CS?^What does a “boost” mean in CS?^Підйом на позицію за допомогою союзника~Getting up to a spot with a teammate’s help;Підвищення рангу за гроші~Raising rank for money;Прискорення бігу гранатою~Running faster with a grenade;Збільшення броні~More armor
-👤^Історія команд: mousesports / MOUZ → FaZe Clan (естонський рифлер). Хто це?^Career: mousesports / MOUZ → FaZe Clan (Estonian rifler). Who is it?^ropz;frozen;broky;karrigan
-🔪^Який ніж у CS називають «мисливським»?^Which CS knife is the “hunter” knife?^Huntsman Knife;Bowie Knife;Nomad Knife;Skeleton Knife
-🏰^Класична карта в замку з драконом (Dragon) і довгими лініями огляду. Яка це карта?^A classic castle map with Dragon and long sightlines. Which map?^Cobblestone;Anubis;Cache;Inferno
-🔄^Що таке «ротація» (rotation)?^What is a rotation?^Переміщення гравців між позиціями або плентами~Players moving between positions or sites;Зміна зброї в руках~Switching weapons;Обмін акаунтами~Swapping accounts;Перезарядка~Reloading
-👾^Скін на AWP з істотою у фіолетово-бірюзових тонах. Який це скін?^An AWP skin with a creature in purple and teal tones. Which skin?^AWP | Hyper Beast;AWP | Containment Breach;AWP | Mortis;AWP | Atheris
-🐭^Емблема з мишкою у червоно-чорно-білих кольорах. Яка це команда?^An emblem with a mouse in red, black and white. Which team?^MOUZ;BIG;Sprout;ALTERNATE aTTaX
-🔫^Який пістолет-кулемет відомий магазином на 50 набоїв і високою скорострільністю?^Which SMG is known for a 50-round magazine and a high rate of fire?^P90;MP7;MP9;PP-Bizon
-👤^Історія команд: Team Liquid → FaZe Clan → Team Liquid (канадський рифлер). Хто це?^Career: Team Liquid → FaZe Clan → Team Liquid (Canadian rifler). Who is it?^Twistzz;NAF;EliGE;oSee
-🤝^Що таке TRADE (розмін) у перестрілці?^What is a trade in a gunfight?^Швидке вбивство суперника у відповідь на смерть союзника~Quickly killing the enemy who just killed your teammate;Обмін скінами після матчу~Swapping skins after the match;Передача бомби~Passing the bomb;Продаж зброї~Selling a weapon;
-👸^Скін на AK-47 із жіночим портретом-імператрицею та золотим орнаментом. Який це скін?^An AK-47 skin with an empress portrait and golden ornaments. Which skin?^AK-47 | The Empress;AK-47 | Legion of Anubis;AK-47 | Phantom Disruptor;AK-47 | Nightwish
-🏭^Індустріальна локація зі складами та вантажівками. Яка це карта?^An industrial location with warehouses and trucks. Which map?^Cache;Vertigo;Nuke;Train
-💫^Для чого кидають pop-flash?^What is a pop-flash used for?^Флешка, що вибухає майже одразу, залишаючи мало часу відвернутися~A flash that pops almost instantly, leaving little time to look away;Підсвітити темні кути~To light up dark corners;Перевірити дим~To test smoke;Імітація гранати~To fake a grenade
-🛡️^Що дає Kevlar + Helmet порівняно зі звичайним бронежилетом?^What does Kevlar + Helmet add compared to Kevlar alone?^Захист від шкоди в голову~Protection against headshot damage;Більше HP понад 100~More than 100 HP;Безшумний біг~Silent movement;Більше слотів під гранати~More grenade slots
-🐺^Який скін на M4A4 зображує демонічного пса з червоно-помаранчевими тонами?^Which M4A4 skin shows a demonic hound in red and orange tones?^M4A4 | Howl;M4A4 | Hellfire;M4A4 | In Living Color;M4A4 | Cyber Security
-💛^Жовто-чорна символіка найвідомішої української кіберспортивної організації. Яка це команда?^The yellow-and-black emblem of the best-known Ukrainian esports organization. Which team?^Natus Vincere (NAVI);Monte;Passion UA;B8
-## h
-👤^Легендарний гравець NAVI, MVP PGL Major Stockholm 2021 і одна з найбільших зірок в історії CS. Хто це?^A legendary NAVI player, MVP of PGL Major Stockholm 2021 and one of the biggest stars in CS history. Who is it?^s1mple;flamie;Edward;Zeus
-👤^Французький AWPer Team Vitality, один із найкращих гравців світу. Хто це?^A French AWPer for Team Vitality, one of the best players in the world. Who is it?^ZywOo;apEX;misutaaa;Kyojin
-🔀^Що таке SPLIT на плент?^What is a split on a bomb site?^Атака одночасно з двох або більше напрямків~Attacking from two or more directions at the same time;Поділ грошей між гравцями~Splitting money between players;Розділення команди на дві дуелі~Splitting the team into two duels;Гра без прицілу~Playing without a crosshair
-📦^У якому кейсі вперше з’явився AWP | Asiimov?^Which case first introduced AWP | Asiimov?^Operation Phoenix Weapon Case;Chroma Case;Breakout Case;Prisma Case
-☢️^Що означають «Heaven» і «Hell» на карті Nuke?^What do “Heaven” and “Hell” mean on Nuke?^Верхня й нижня позиції біля пленту~The upper and lower positions near the site;Т-спаун і КТ-спаун~T spawn and CT spawn;Два різні пленти~Two different bomb sites;Підземний тунель~An underground tunnel
-⏱️^Скільки триває стандартний час раунду в змагальному режимі (без часу бомби)?^What is the standard round time in competitive play (excluding bomb time)?^1:55;1:30;2:00;2:15
-🎙️^Яка основна роль karrigan у команді?^What is karrigan’s primary role on a team?^Капітан (IGL)~Captain (in-game leader);Основний снайпер~Main AWPer;Луркер~Lurker;Аналітик~Analyst
-🔬^Який діапазон Float відповідає стану Factory New?^Which Float range corresponds to Factory New?^0.00 – 0.07;0.07 – 0.15;0.15 – 0.38;0.45 – 1.00
-🔬^Який діапазон Float відповідає стану Field-Tested?^Which Float range corresponds to Field-Tested?^0.15 – 0.38;0.00 – 0.07;0.07 – 0.15;0.38 – 0.45
-🔬^Який діапазон Float відповідає стану Battle-Scarred?^Which Float range corresponds to Battle-Scarred?^0.45 – 1.00;0.07 – 0.15;0.15 – 0.38;0.38 – 0.45
-💵^Скільки грошей дають за перший програний раунд (без серії поразок)?^How much money does a team get for losing a round at a zero loss streak?^$1400;$1000;$1900;$2400
-🕵️^Що означає кол LURK?^What does the call LURK mean?^Гравець діє окремо від групи, перехоплюючи ротації та фланги~A player acts apart from the group, catching rotations and flanks;Прямий раш без гранат~A straight rush with no grenades;Зміна сторони на паузі~Switching sides during a pause;Кидок усіх гранат у плент~Throwing all grenades into the site
-🟥^Який колір рідкості відповідає рівню Covert (Таємне)?^Which rarity color represents the Covert grade?^Червоний~Red;Синій~Blue;Фіолетовий~Purple;Рожевий~Pink
-🟪^Який колір рідкості відповідає рівню Classified (Засекречене)?^Which rarity color represents the Classified grade?^Рожевий~Pink;Світло-синій~Light blue;Фіолетовий~Purple;Червоний~Red
-👤^b1t — вихованець академії, який потрапив до основи і виграв мейджор. З якою командою?^b1t — an academy graduate who joined the main roster and won a Major. With which team?^Natus Vincere (NAVI);Spirit;Virtus.pro;NIP
-💨^Як димова граната взаємодіє з вогнем від Molotov / Incendiary?^How does a Smoke Grenade interact with Molotov / Incendiary fire?^Гасить вогонь у зоні дії диму~It extinguishes fire inside the smoke;Підсилює вогонь~It strengthens the fire;Не впливає на вогонь~It has no effect on fire;Перетворює вогонь на газ~It turns fire into gas
-💲^Скільки коштує AWP у змагальному режимі CS2?^How much does the AWP cost in competitive CS2?^$4750;$4200;$5000;$5200
-💲^Скільки коштує AK-47 у змагальному режимі CS2?^How much does the AK-47 cost in competitive CS2?^$2700;$2500;$2900;$3100
-⚓^Хто такий ANCHOR на пленті?^Who is an ANCHOR on a bomb site?^Гравець, який тримає плент в обороні до підходу підкріплення~A player holding the site on defense until reinforcements arrive;Гравець з AWP на міді~A player with an AWP in mid;Гравець з бомбою на старті~The player carrying the bomb at the start;Снайпер на Т-спауні~A sniper at T spawn
-🎭^Навіщо гравці роблять FAKE DEFUSE?^Why do players fake a defuse?^Щоб виманити суперника з укриття або змусити витратити гранати~To lure an enemy out of cover or make them waste utility;Щоб отримати гроші без дефузу~To earn money without defusing;Щоб вимкнути таймер C4~To stop the C4 timer;Щоб скинути зброю~To drop a weapon
-📈^Що рахує лічильник StatTrak на зброї?^What does the StatTrak counter on a weapon count?^Кількість вбивств цією зброєю~The number of kills made with this weapon;Кількість пострілів у матчі~Shots fired in a match;Кількість раундів зі скіном~Rounds played with the skin;Рівень Float~The Float value
-👤^m0NESY перед переходом до G2 Esports грав у складі академії. Якої?^Before joining G2 Esports, m0NESY played for an academy team. Which one?^NAVI Junior;MOUZ NXT;Team Spirit Academy;Astralis Talent
-🚇^Як називаються проходи до B / міду на Dust II з боку T, що ведуть через тунелі?^What are the tunnel routes leading to B / mid on Dust II called?^Tunnels (Upper / Lower Tunnels);Connector;Palace;Squeaky
-🏃^Що робить counter-strafing під час стрільби з гвинтівки?^What does counter-strafing do when firing a rifle?^Швидко гасить інерцію руху для точнішого першого пострілу~Quickly cancels movement momentum for a more accurate first shot;Збільшує швидкість бігу~Increases running speed;Зменшує віддачу в стрибку~Reduces recoil while jumping;Вмикає автоприцілювання~Turns on auto-aim
-🔫^Який пістолет має високу пробивну здатність і може вбити в голову з одного пострілу?^Which pistol has high armor penetration and can one-tap headshots?^Desert Eagle;Glock-18;Dual Berettas;USP-S
-🔁^Скільки раундів у кожній половині овертайму в стандартних правилах (MR3)?^How many rounds per side in standard overtime (MR3)?^3 раунди на сторону~3 rounds per side;5 раундів на сторону~5 rounds per side;2 раунди на сторону~2 rounds per side;6 раундів на сторону~6 rounds per side
-🌱^Що таке Pattern Seed на скіні?^What is the Pattern Seed on a skin?^Число, що визначає розташування текстури на моделі~A number that determines where the texture is placed on the model;Кількість наклейок на зброї~The number of stickers on the weapon;Знос у відсотках~Wear in percent;Код кейса~The case code
-🍌^Як називається вузький прохід з боку T, що веде до пленту B на Inferno?^What is the narrow route from the T side to B site on Inferno called?^Banana;Catwalk;Ivy;Radio
-🎁^Навіщо гравці роблять DROP зброї союзникам?^Why do teammates drop weapons for each other?^Щоб вирівняти економіку й зібрати потрібний сетап~To even out the economy and build the right setup;Щоб сховати зброю від ворогів~To hide weapons from enemies;Щоб зменшити вагу гравця~To reduce player weight;Щоб отримати бонус~To get a bonus
-🪷^Що зображено на скіні AK-47 | Wild Lotus?^What is shown on the AK-47 | Wild Lotus skin?^Квітка лотоса й деталізований орнамент~A lotus flower with a detailed ornament;Однотонне фарбування~A plain single-color paint job;Піксельний камуфляж~Pixel camouflage;Дерев’яний корпус без малюнка~A wooden body with no artwork
-👤^Хто був легендарним капітаном, пов’язаним зі складом NAVI ранніх років CS:GO?^Who was the legendary captain associated with early CS:GO NAVI?^Zeus;GuardiaN;seized;kehlan
-⏸️^Навіщо команда бере тактичну паузу?^Why does a team call a tactical pause?^Обговорити план, економіку або збити темп суперника~To discuss a plan or economy, or break the opponent’s momentum;Змінити скіни на сервері~To change skins on the server;Перезавантажити карту~To restart the map;Замінити гравця посеред раунду~To substitute a player mid-round
-🔒^Що таке Trade Hold (обмеження на обмін) на предметі в Steam?^What is a Trade Hold (trade cooldown) on an item in Steam?^Період, коли предмет не можна передати чи продати~A period when the item cannot be traded or sold;Постійна заборона на використання в грі~A permanent ban on using it in game;Автоматичне зниження Float~An automatic Float decrease;Зміна кольору скіна~A change in skin color
-
-# ===== Додано: нові питання (v9) =====
-## e
-🔥^Яка граната створює вогонь на підлозі?^Which grenade creates fire on the ground?^Molotov;Smoke;Flashbang;Decoy
-🏙️^У якому місті засновано команду Natus Vincere?^In which city was Natus Vincere founded?^Київ~Kyiv;Харків~Kharkiv;Львів~Lviv;Одеса~Odesa
-## m
-🔫^Скільки коштує Desert Eagle?^How much does the Desert Eagle cost?^$700;$500;$600;$800
-⚡^Що робить Zeus x27?^What does the Zeus x27 do?^Б’є струмом і вбиває зблизька~Shocks and kills at close range;Стріляє з дальньої дистанції~Shoots from long range;Закладає міни~Plants mines;Лікує союзників~Heals teammates
-🔁^Скільки раундів грають до зміни сторін у CS2 (формат MR12)?^How many rounds are played before the sides switch in CS2 (MR12)?^12;15;10;16
-🎯^Скільки раундів треба виграти, щоб перемогти на карті у старому форматі MR15 (CS:GO)?^How many rounds must you win to take a map in the old MR15 format (CS:GO)?^16;15;13;12
-👥^Як називається режим CS2, у якому грають 2 проти 2?^What is the CS2 mode where 2 play against 2 called?^Wingman;Deathmatch;Arms Race;Danger Zone
-🏁^Як називається режим, у якому нова зброя видається за кожне вбивство?^What is the mode in which you get a new weapon for each kill?^Arms Race;Wingman;Casual;Retake
-🇧🇷^Яку країну представляє команда FURIA?^Which country does the team FURIA represent?^Бразилія~Brazil;Аргентина~Argentina;Португалія~Portugal;Мексика~Mexico
-🏆^У якому році NAVI виграла PGL Major Stockholm?^In which year did NAVI win PGL Major Stockholm?^2021;2018;2019;2022
-💰^Яку максимальну суму грошей може мати гравець у змагальному режимі?^What is the maximum amount of money a player can hold in competitive mode?^$16000;$10000;$12000;$20000
-💣^Скільки коштує Flashbang?^How much does a Flashbang cost?^$200;$150;$250;$300
-💣^Скільки коштує HE Grenade?^How much does an HE Grenade cost?^$300;$200;$400;$500
-## h
-🛡️^Скільки коштує бронежилет без шолома (Kevlar)?^How much does body armor without a helmet (Kevlar) cost?^$650;$500;$800;$1000
-🔥^Скільки коштує Molotov для сторони T?^How much does a Molotov cost for the T side?^$400;$300;$500;$600
-🇩🇰^Який псевдонім має данський гравець Ніколай Рідц?^What is the in-game name of the Danish player Nicolai Reedtz?^device;gla1ve;dupreeh;Magisk
-🇧🇦^З якої країни гравець NiKo?^Which country is the player NiKo from?^Боснія і Герцеговина~Bosnia and Herzegovina;Сербія~Serbia;Хорватія~Croatia;Чорногорія~Montenegro
-
-# ===== Додано у v10 =====
-## e
-👥^Скільки гравців у кожній команді в стандартному змагальному матчі CS2?^How many players are on each team in a standard competitive CS2 match?^5;4;6;10
-💣^Яка сторона закладає бомбу C4?^Which side plants the C4 bomb?^Терористи (T)~Terrorists (T);Контртерористи (CT)~Counter-Terrorists (CT);Обидві~Both;Жодна~Neither
-🔧^Яка сторона може купити набір сапера?^Which side can buy a defuse kit?^Контртерористи (CT)~Counter-Terrorists (CT);Терористи (T)~Terrorists (T);Обидві~Both;Жодна~Neither
-🛒^Яка клавіша за замовчуванням відкриває меню закупівлі?^Which key opens the buy menu by default?^B;Q;Tab;C
-🔦^Яка клавіша за замовчуванням дозволяє оглянути зброю?^Which key inspects your weapon by default?^F;E;R;G
-🎒^Яка клавіша за замовчуванням викидає зброю з рук?^Which key drops your weapon by default?^G;E;F;B
-🔪^Яка клавіша за замовчуванням обирає ніж?^Which key switches to the knife by default?^3;1;2;4
-🪖^Яке максимальне здоров’я гравця на початку раунду?^What is the player’s maximum health at the start of a round?^100;150;125;200
-🏷️^Що означає префікс de_ у назві карти?^What does the de_ prefix in a map name mean?^Режим із бомбою~Bomb defusal mode;Режим із заручниками~Hostage mode;Режим без зброї~Knife-only mode;Тренувальний режим~Training mode
-🏷️^Що означає префікс cs_ у назві карти?^What does the cs_ prefix in a map name mean?^Режим із заручниками~Hostage rescue mode;Режим із бомбою~Bomb defusal mode;Гонка озброєнь~Arms race;Режим дуелей~Duel mode
-## m
-🧰^Скільки коштує набір сапера?^How much does a defuse kit cost?^$400;$200;$300;$500
-⚡^Скільки коштує Zeus x27?^How much does the Zeus x27 cost?^$200;$100;$400;$50
-🏁^Скільки раундів потрібно виграти для перемоги в матчі формату MR12?^How many rounds must a team win to take an MR12 match?^13;16;12;15
-🔫^Скільки патронів у магазині AK-47?^How many rounds are in an AK-47 magazine?^30;25;20;35
-🔫^Скільки патронів у магазині Glock-18?^How many rounds are in a Glock-18 magazine?^20;15;12;17
-🎯^Скільки патронів у магазині AWP?^How many rounds are in an AWP magazine?^5;10;7;3
-🔫^Яка зброя відома під прізвиськом «Скаут»?^Which weapon is nicknamed the “Scout”?^SSG 08;AWP;SCAR-20;G3SG1
-🎖️^Який найвищий ранг у змагальному режимі CS:GO?^What is the highest rank in CS:GO competitive?^The Global Elite;Supreme Master First Class;Legendary Eagle Master;Distinguished Master Guardian
-🥈^Який найнижчий ранг у змагальному режимі CS:GO?^What is the lowest rank in CS:GO competitive?^Silver I;Silver Elite;Gold Nova I;Master Guardian I
-👥^Скільки гравців у команді в режимі Wingman?^How many players are on a team in Wingman mode?^2;3;4;5
-🔫^Яка автоматична снайперська гвинтівка доступна лише терористам?^Which auto sniper rifle is available only to Terrorists?^G3SG1;SCAR-20;AWP;SSG 08
-🔫^Яка автоматична снайперська гвинтівка доступна лише контртерористам?^Which auto sniper rifle is available only to Counter-Terrorists?^SCAR-20;G3SG1;AWP;SSG 08
-🔫^Яка гвинтівка з оптичним прицілом доступна лише терористам?^Which scoped rifle is available only to Terrorists?^SG 553;AUG;FAMAS;M4A1-S
-🔫^Яка гвинтівка з оптичним прицілом доступна лише контртерористам?^Which scoped rifle is available only to Counter-Terrorists?^AUG;SG 553;Galil AR;AK-47
-## h
-🧑‍💻^Хто створив Counter-Strike як мод до Half-Life?^Who created Counter-Strike as a Half-Life mod?^Мінь «Гусман» Ле та Джесс Кліфф~Minh “Gooseman” Le and Jess Cliffe;Гейб Ньюелл і Майк Гарінгтон~Gabe Newell and Mike Harrington;Джон Кармак і Джон Ромеро~John Carmack and John Romero;Роберт Лі та Ден Ларсен~Robert Lee and Dan Larsen
-📅^У якому році Valve придбала права на Counter-Strike?^In which year did Valve acquire the rights to Counter-Strike?^2000;1999;2003;2004
-📅^У якому році вийшла Counter-Strike: Global Offensive?^In which year was Counter-Strike: Global Offensive released?^2012;2010;2014;2016
-💽^У якому році вийшла версія Counter-Strike 1.6?^In which year was Counter-Strike 1.6 released?^2003;2000;2005;2007
-🇺🇦^Яка українська організація виграла PGL Major Stockholm 2021?^Which Ukrainian organization won PGL Major Stockholm 2021?^Natus Vincere (NAVI);G2 Esports;Team Vitality;FaZe Clan
+🎮^^^huNter-;b1t;apEX;iM^Троє з них вигравали мейджор з Counter-Strike, а huNter- ще не ставав чемпіоном мейджору.~Three of them have won a Counter-Strike Major, while huNter- has not won a Major.
+🎮^^^HeatoN;dupreeh;apEX;olofmeister^Троє з них вигравали мейджори в CS:GO, а HeatoN — легенда епохи CS 1.6.~Three of them won CS:GO Majors, while HeatoN is a legend of the CS 1.6 era.
+🎮^^^nitr0;s1mple;ZywOo;FalleN^Троє з них відомі як основні снайпери (AWPer), а nitr0 відомий насамперед як капітан та ріфлер.~Three of them are known as primary AWPers, while nitr0 is primarily known as an in-game leader and rifler.
+🎮^^^fer;device;ZywOo;s1mple^Троє з них хоча б раз ставали гравцем року №1 за версією HLTV, а fer ніколи не посідав перше місце в рейтингу.~Three of them have been named HLTV's number one player of the year, while fer has never topped the ranking.
+🎮^^^GuardiaN;GeT_RiGhT;f0rest;friberg^Троє з них входили до легендарного складу Ninjas in Pyjamas, який мав серію з 87 перемог поспіль на картах, а GuardiaN грав за NAVI та FaZe.~Three of them were part of the legendary Ninjas in Pyjamas lineup that had an 87-map winning streak, while GuardiaN played for NAVI and FaZe.
+🎮^^^Twistzz;EliGE;NAF;Stewie2K^Троє з них виграли Intel Grand Slam один раз, а Twistzz став дворазовим володарем цього титулу.~Three of them won the Intel Grand Slam once, while Twistzz became a two-time winner.
+🎮^^^b1t;ropz;Twistzz;karrigan^Троє з них здобули Intel Grand Slam Season 4 разом у FaZe Clan, а b1t виграв Intel Grand Slam Season 3 у складі NAVI.~Three of them won Intel Grand Slam Season 4 together with FaZe Clan, while b1t won Season 3 with NAVI.
+🎮^^^ZywOo;ropz;torzsi;frozen^Троє з них у різні роки виступали за MOUZ, а ZywOo грав за Team Vitality.~Three of them played for MOUZ in different years, while ZywOo played for Team Vitality.
+🎮^^^Brollan;siuhy;Jimpphat;torzsi^Троє з них пройшли через академічний склад MOUZ NXT, а Brollan не виступав за цю академію.~Three of them came through the MOUZ NXT academy roster, while Brollan never played for that academy.
+🎮^^^w0nderful;headtr1ck;npl;b1t^Троє з них пройшли через академію NAVI Junior, а w0nderful приєднався до NAVI з інших команд.~Three of them came through NAVI Junior, while w0nderful joined NAVI from other teams.
+🎮^^^Snax;pronax;flusha;JW^Троє з них виграли три мейджори з Fnatic у 2013–2015 роках, а Snax став чемпіоном мейджору з іншою командою.~Three of them won three Majors with Fnatic between 2013 and 2015, while Snax won a Major with another team.
+🎮^^^kennyS;Kjaerbye;Magisk;gla1ve^Троє з них вигравали мейджори у складі Astralis, а kennyS виграв DreamHack Open Cluj-Napoca 2015 з Team EnVyUs.~Three of them won Majors with Astralis, while kennyS won DreamHack Open Cluj-Napoca 2015 with Team EnVyUs.
+🎮^^^NiKo;TaZ;NEO;B1ad3^Троє з них після ігрової кар'єри стали тренерами професійних команд, а NiKo продовжує виступати як гравець.~Three of them became professional team coaches after their playing careers, while NiKo continues to compete as a player.
+🎮^^^s1mple;B1ad3;zonic;XTQZZZ^Троє з них відомі як професійні тренери, а s1mple відомий насамперед як гравець.~Three of them are known as professional coaches, while s1mple is primarily known as a player.
+🎮^^^karrigan;sycrone;ash;saw^Троє з них є професійними тренерами, а karrigan — діючий гравець і капітан (IGL).~Three of them are professional coaches, while karrigan is an active player and in-game leader (IGL).
+🎮^^^RobbaN;B1ad3;Kane;Starix^Троє з них у різні роки тренували Natus Vincere, а RobbaN був тренером FaZe Clan.~Three of them coached Natus Vincere in different years, while RobbaN coached FaZe Clan.
+🎮^^^zonic;TaZ;Swani;XTQZZZ^Троє з них у різні роки тренували G2 Esports, а zonic відомий роботою з Astralis, Vitality та Falcons.~Three of them coached G2 Esports in different years, while zonic is known for his work with Astralis, Vitality, and Falcons.
+🎮^^^f0rest;Maikelele;allu;pyth^Троє з них змінювали один одного на позиції п'ятого гравця Ninjas in Pyjamas у 2014–2016 роках, а f0rest був постійним гравцем основи.~Three of them rotated as the fifth player for Ninjas in Pyjamas between 2014 and 2016, while f0rest was a permanent core player.
+🎮^^^Twistzz;LUCAS1;k0nfig;nitr0^Троє з них мають цифру у своєму ніку, а в ніку Twistzz цифр немає.~Three of them have a digit in their nickname, while Twistzz has no digits.
+🎮^^^b1t;ZywOo;kennyS;broky^Троє з них відомі як основні снайпери (AWPer), а b1t грає на позиції ріфлера.~Three of them are known as primary AWPers, while b1t plays as a rifler.
+🎮^^^shroud;tarik;Stewie2K;Skadoodle^Троє з них виграли ELEAGUE Major Boston 2018 у складі Cloud9, а shroud не входив до чемпіонського складу.~Three of them won ELEAGUE Major Boston 2018 with Cloud9, while shroud was not part of the championship roster.
+🎮^^^KRIMZ;JW;flusha;pronax^Троє з них виграли всі три мейджори Fnatic у 2013–2015 роках, а KRIMZ приєднався до команди після першого титулу.~Three of them won all three Fnatic Majors between 2013 and 2015, while KRIMZ joined the team after its first title.
+🎮^^^Maikelele;f0rest;GeT_RiGhT;friberg^Троє з них входили до основного складу Ninjas in Pyjamas під час легендарної серії з 87 перемог на картах, а Maikelele приєднався пізніше.~Three of them were part of the core Ninjas in Pyjamas lineup during the legendary 87-map winning streak, while Maikelele joined later.
+🎮^^^NiKo;s1mple;ZywOo;coldzera^Троє з них хоча б раз ставали найкращим гравцем світу за версією HLTV, а NiKo ніколи не посідав перше місце в рейтингу.~Three of them have been ranked the world's number one player by HLTV, while NiKo has never topped the ranking.
+🎮^^^rain;device;GuardiaN;broky^Троє з них відомі як основні снайпери (AWPer), а rain є ріфлером.~Three of them are known as primary AWPers, while rain is a rifler.
+🎮^^^ropz;karrigan;gla1ve;FalleN^Троє з них відомі як капітани та внутрішньоігрові лідери (IGL), а ropz переважно грає роль люркера.~Three of them are known as captains and in-game leaders (IGLs), while ropz primarily plays as a lurker.
+🎮^^^NiKo;rain;karrigan;broky^Троє з них виграли PGL Major Antwerp 2022 у складі FaZe Clan, а NiKo не входив до чемпіонського складу.~Three of them won PGL Major Antwerp 2022 with FaZe Clan, while NiKo was not part of the championship roster.
+🎮^^^ropz;apEX;ZywOo;Spinx^Троє з них виграли BLAST.tv Paris Major 2023 у складі Team Vitality, а ropz не був учасником команди.~Three of them won BLAST.tv Paris Major 2023 with Team Vitality, while ropz was not part of the team.
+🎮^^^shox;kennyS;apEX;Happy^Троє з них виграли DreamHack Open Cluj-Napoca 2015 у складі Team EnVyUs, а shox не входив до чемпіонського складу.~Three of them won DreamHack Open Cluj-Napoca 2015 with Team EnVyUs, while shox was not part of the championship roster.
+🎮^^^Magisk;device;gla1ve;Xyp9x^Троє з них виграли чотири мейджори у складі Astralis, а Magisk виграв із командою три мейджори.~Three of them won four Majors with Astralis, while Magisk won three Majors with the team.
+🎮^^^jL;s1mple;iM;Aleksib^Троє з них стали чемпіонами PGL Major Copenhagen 2024 у складі NAVI, а s1mple залишив команду до цього турніру.~Three of them became PGL Major Copenhagen 2024 champions with NAVI, while s1mple had left the team before the tournament.
+🎮^^^Twistzz;EliGE;NAF;Stewie2K^Троє з них виграли Intel Grand Slam лише у складі Team Liquid, а Twistzz також здобув цей титул із FaZe Clan.~Three of them won the Intel Grand Slam only with Team Liquid, while Twistzz also won the title with FaZe Clan.
