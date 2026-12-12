@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Dantes1654">
+<title>ЗГРАЯ</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="left"><a class="back" href="index.html">← <span data-i18n="leaveRoom"></span></a><img class="mini-logo" src="logo.svg" alt=""></div>
+  <div class="right"><div id="userbox"></div><div class="lang"><button data-lang="uk">UA</button><button data-lang="en">EN</button></div></div>
+</div>
+
+<div class="away-banner" id="awayBanner" style="display:none" data-i18n="hostAwayBanner"></div>
+
+<h1 data-i18n="youAreIn" id="title"></h1>
+
+<div class="card" id="lobbyCard" style="max-width:500px">
+  <div class="center">
+    <div class="muted" data-i18n="codeLabel"></div>
+    <div class="bigcode" id="roomCode" style="font-size:3rem">····</div>
+    <button class="btn ghost small" id="eyeBtn" style="max-width:240px;margin:0 auto"></button>
+    <p class="muted" id="status" data-i18n="waitHost"></p>
+    <p class="error" id="error"></p>
+  </div>
+  <div id="info" style="display:none">
+    <hr class="line">
+    <div class="gamehead"><div id="gArt"></div><h2 id="gName"></h2></div>
+    <h3 data-i18n="aboutGame"></h3>
+    <p class="about" id="gDesc"></p>
+    <h3 data-i18n="howToPlay"></h3>
+    <ol class="rules" id="gRules"></ol>
+  </div>
+</div>
+
+<div id="nightStrip" class="night-strip" style="display:none"></div>
+<div id="gameBox" style="width:100%;display:none"></div>
+
+<footer class="footer"><span data-i18n="authorBy"></span> <b>Dantes1654</b></footer>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="i18n.js"></script>
+<script src="games.js"></script>
+<script src="auth.js"></script>
+<script src="sound.js"></script>
+<script src="report.js"></script>
+<script src="player-game.js"></script>
+<script src="party-screen.js?v=7"></script>
+<script>
+const params = new URLSearchParams(location.search);
+const code = (params.get('room') || '').toUpperCase();
+let lastError = null, game = null, lastSt = null;
+const $ = (id) => document.getElementById(id);
+const codeUI = initCodeToggle($('roomCode'), $('eyeBtn'));
+codeUI.set(code);
+Sound.music('menu');
+
+function render() {
+  if (game) {
+    $('gName').textContent = game[lang].name;
+    fillGameInfo(game, $('gDesc'), $('gRules'));
+  }
+  $('error').textContent = lastError ? t(lastError) : '';
+  codeUI.paint();
+  PlayerGame.rerender();
+  PartyScreen.rerender();
+  if (lastSt) updateNightStrip($('nightStrip'), lastSt);
+}
+window.onLangChange = render;
+
+function enterGame() { $('lobbyCard').style.display = 'none'; $('title').style.display = 'none'; $('gameBox').style.display = 'block'; }
+function leaveGame() { lastSt = null; $('nightStrip').style.display = 'none'; $('lobbyCard').style.display = 'block'; $('title').style.display = 'block'; $('gameBox').style.display = 'none'; PlayerGame.clear(); PartyScreen.clear(); }
+
+function showError(key) {
+  lastError = key;
+  leaveGame();
+  $('status').style.display = 'none';
+  $('info').style.display = 'none';
+  render();
+}
+
+(async () => {
+  if (!code) { location.href = 'index.html'; return; }
+  const me = await loadMe();
+  if (!me) return goLogin();
+  renderUserbox(me);
+
+  // Два «екрани» в одному місці: вікторина (PlayerGame) і решта режимів (PartyScreen)
+  const boxQ = document.createElement('div'), boxP = document.createElement('div');
+  $('gameBox').append(boxQ, boxP);
+  PlayerGame.mount(boxQ, { myId: me.id, send: (i) => socket.emit('player:answer', { choice: i }) });
+  PartyScreen.mount(boxP, { role: 'player', myId: me.id, send: (d) => socket.emit('player:input', d), sendDraw: (op) => socket.emit('player:draw', op) });
+  const socket = io();
+  socket.on('game:state', (st) => {
+    enterGame();
+    if (st.kind === 'quiz') { PartyScreen.clear(); PlayerGame.update(st); }
+    else { PlayerGame.clear(); PartyScreen.update(st); }
+    lastSt = st; updateNightStrip($('nightStrip'), st);
+  });
+  socket.on('draw:ops', (d) => PartyScreen.drawOps(d.ops));
+  socket.on('draw:chat', (m) => PartyScreen.chat(m));
+  socket.on('game:stopped', () => leaveGame());
+  socket.on('room:hostwatch', () => showError('host_watch'));   // стример перемкнувся на «Тільки дивлюсь»
+  socket.on('room:closed', () => { Sound.play('error'); $('awayBanner').style.display = 'none'; showError('roomClosed'); });
+  // Стример отключился (обновил страницу, пропал интернет): показываем плашку, игроков не выгоняем
+  socket.on('room:meta', (m) => { $('awayBanner').style.display = m.hostAway ? 'block' : 'none'; });
+
+  // Заходим в комнату при первом подключении и повторно, если у игрока пропала связь
+  let firstJoin = true;
+  socket.on('connect', () => {
+    socket.emit('player:join', { code }, (res) => {
+      if (res.error) { Sound.play('error'); return showError(res.error); }
+      game = gameById(res.game);
+      $('gArt').innerHTML = '';
+      $('gArt').appendChild(gameArt(game));
+      $('info').style.display = 'block';
+      render();
+      PlayerGame.setChoice(res.myChoice);
+      if (firstJoin) Sound.play('success');
+      firstJoin = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>
