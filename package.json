@@ -1,6 +1,6 @@
 {
   "name": "streamgames",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Mini-games for Twitch streamers and their viewers",
   "main": "server.js",
   "scripts": { "start": "node server.js" },

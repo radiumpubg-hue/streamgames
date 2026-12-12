@@ -25,6 +25,9 @@ if (process.env.REPORT_URL) cfg.reportUrl = process.env.REPORT_URL;
 if (process.env.REPORT_SECRET) cfg.reportSecret = process.env.REPORT_SECRET;
 cfg.baseUrl = cfg.baseUrl.replace(/\/+$/, '');
 const twitchOn = !!(cfg.twitchClientId && cfg.twitchClientSecret);
+if (twitchOn && cfg.twitchClientId === cfg.twitchClientSecret) {
+  console.log('!!! УВАГА: twitchClientId і twitchClientSecret однакові. Це помилка: Client Secret треба створити кнопкою «New Secret» у dev.twitch.tv/console.');
+}
 
 const GAME_IDS = ['quick', 'cs', 'sort', 'story', 'meme', 'draw', 'night'];
 
@@ -94,7 +97,14 @@ app.get('/auth/twitch/callback', async (req, res) => {
       })
     });
     const token = await tokenRes.json();
-    if (!token.access_token) throw new Error('no token: ' + JSON.stringify(token));
+    if (!token.access_token) {
+      const msg = String(token.message || '');
+      let hint = '';
+      if (/client secret/i.test(msg)) hint = ' → Неправильний Client Secret. Створи новий кнопкою «New Secret» у dev.twitch.tv/console.';
+      else if (/redirect/i.test(msg)) hint = ' → Redirect URL не збігається. У консолі Twitch має бути точно: ' + cfg.baseUrl + '/auth/twitch/callback';
+      else if (/invalid client/i.test(msg)) hint = ' → Неправильний Client ID.';
+      throw new Error('Twitch не дав токен: ' + JSON.stringify(token) + hint);
+    }
     const userRes = await fetch('https://api.twitch.tv/helix/users', {
       headers: { Authorization: 'Bearer ' + token.access_token, 'Client-Id': cfg.twitchClientId }
     });
