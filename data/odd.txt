@@ -1,0 +1,152 @@
+# «Хто зайвий». Формат рядка: іконка^^^зайвий;другий;третій;четвертий^пояснення UK~пояснення EN
+# (два порожні поля після іконки означають «питання за замовчуванням» з рядка '## q'). Перший нік у рядку — ЗАЙВИЙ.
+# Щоб додати своє питання, скопіюй будь-який рядок нижче і зміни ніки та пояснення.
+# Перший варіант у рядку — ЗАЙВИЙ (правильна відповідь); у грі варіанти перемішуються.
+## q Хто зайвий серед цих представників Counter-Strike?~Who is the odd one out among these Counter-Strike figures?
+## m
+🎮^^^Snax;olofmeister;JW;Brollan^Троє з них родом зі Швеції, а Snax — з Польщі.~Three of them are from Sweden, while Snax is from Poland.
+🎮^^^allu;Aleksib;iM;w0nderful^Троє з них грали у NAVI, яка виграла Major у Копенгагені 2024, а allu там не грав.~Three of them played for NAVI, the champions of the Copenhagen Major 2024, while allu did not.
+🎮^^^Twistzz;LUCAS1;k0nfig;nitr0^Троє з них мають цифру в нікнеймі, а в нікнеймі Twistzz цифри немає.~Three of them have a digit in their nickname, while Twistzz has none.
+🎮^^^ZywOo;f0rest;Brollan;friberg^Троє з них родом зі Швеції, а ZywOo — з Франції.~Three of them are from Sweden, while ZywOo is from France.
+🎮^^^Aleksib;RpK;Happy;bodyy^Троє з них родом з Франції, а Aleksib — з Фінляндії.~Three of them are from France, while Aleksib is from Finland.
+🎮^^^arT;kennyS;SmithZz;KioShiMa^Троє з них родом з Франції, а arT — з Бразилії.~Three of them are from France, while arT is from Brazil.
+🎮^^^RpK;jL;Aleksib;b1t^Троє з них грали у NAVI, яка виграла Major у Копенгагені 2024, а RpK там не грав.~Three of them played for NAVI, the champions of the Copenhagen Major 2024, while RpK did not.
+🎮^^^NiKo;device;gla1ve;Magisk^Троє з них грали у золотому складі Astralis, що виграв три мажори (2018–2019), а NiKo там не грав.~Three of them played for the golden Astralis lineup that won three Majors (2018–2019), while NiKo did not.
+🎮^^^s1mple;apEX;kennyS;SmithZz^Троє з них родом з Франції, а s1mple — з України.~Three of them are from France, while s1mple is from Ukraine.
+🎮^^^Ex6TenZ;rain;ropz;Twistzz^Троє з них грали у FaZe Clan у 2022 році, а Ex6TenZ там не грав.~Three of them played for FaZe Clan in 2022, while Ex6TenZ did not.
+🎮^^^Brollan;Snax;NEO;TaZ^Троє з них родом з Польщі, а Brollan — зі Швеції.~Three of them are from Poland, while Brollan is from Sweden.
+🎮^^^huNter-;allu;sergej;suNny^Троє з них родом з Фінляндії, а huNter- — з Боснії.~Three of them are from Finland, while huNter- is from Bosnia.
+🎮^^^Snax;iM;b1t;w0nderful^Троє з них грали у NAVI, яка виграла Major у Копенгагені 2024, а Snax там не грав.~Three of them played for NAVI, the champions of the Copenhagen Major 2024, while Snax did not.
+🎮^^^sergej;k0nfig;HEN1;Stewie2K^Троє з них мають цифру в нікнеймі, а в нікнеймі sergej цифри немає.~Three of them have a digit in their nickname, while sergej has none.
+🎮^^^n0thing;cadiaN;jabbi;k0nfig^Троє з них родом з Данії, а n0thing — зі США.~Three of them are from Denmark, while n0thing is from the USA.
+🎮^^^REZ;rain;ropz;broky^Троє з них грали у FaZe Clan у 2022 році, а REZ там не грав.~Three of them played for FaZe Clan in 2022, while REZ did not.
+🎮^^^NiKo;Zeus;karrigan;B1ad3^Троє з них — ігрові лідери (капітани), а NiKo не капітан.~Three of them are in-game leaders (captains), while NiKo is not.
+🎮^^^SmithZz;olofmeister;flusha;KRIMZ^Троє з них родом зі Швеції, а SmithZz — з Франції.~Three of them are from Sweden, while SmithZz is from France.
+🎮^^^hallzerk;allu;Aleksib;suNny^Троє з них родом з Фінляндії, а hallzerk — з Норвегії.~Three of them are from Finland, while hallzerk is from Norway.
+🎮^^^stavn;b1t;w0nderful;B1ad3^Троє з них родом з України, а stavn — з Данії.~Three of them are from Ukraine, while stavn is from Denmark.
+🎮^^^jL;shox;Happy;bodyy^Троє з них родом з Франції, а jL — з Литви.~Three of them are from France, while jL is from Lithuania.
+🎮^^^ropz;fer;fnx;yuurih^Троє з них родом з Бразилії, а ropz — з Естонії.~Three of them are from Brazil, while ropz is from Estonia.
+🎮^^^ropz;Xyp9x;n0thing;nitr0^Троє з них мають цифру в нікнеймі, а в нікнеймі ropz цифри немає.~Three of them have a digit in their nickname, while ropz has none.
+🎮^^^RpK;GeT_RiGhT;JW;friberg^Троє з них родом зі Швеції, а RpK — з Франції.~Three of them are from Sweden, while RpK is from France.
+🎮^^^olofmeister;Ex6TenZ;w0nderful;Stewie2K^Троє з них мають цифру в нікнеймі, а в нікнеймі olofmeister цифри немає.~Three of them have a digit in their nickname, while olofmeister has none.
+🎮^^^s1mple;byali;pashaBiceps;TaZ^Троє з них родом з Польщі, а s1mple — з України.~Three of them are from Poland, while s1mple is from Ukraine.
+🎮^^^ZywOo;HEN1;k0nfig;nitr0^Троє з них мають цифру в нікнеймі, а в нікнеймі ZywOo цифри немає.~Three of them have a digit in their nickname, while ZywOo has none.
+🎮^^^RpK;FalleN;fnx;KSCERATO^Троє з них родом з Бразилії, а RpK — з Франції.~Three of them are from Brazil, while RpK is from France.
+🎮^^^suNny;device;dupreeh;blameF^Троє з них родом з Данії, а suNny — з Фінляндії.~Three of them are from Denmark, while suNny is from Finland.
+🎮^^^shox;f0rest;LUCAS1;nitr0^Троє з них мають цифру в нікнеймі, а в нікнеймі shox цифри немає.~Three of them have a digit in their nickname, while shox has none.
+🎮^^^GeT_RiGhT;shox;RpK;KioShiMa^Троє з них родом з Франції, а GeT_RiGhT — зі Швеції.~Three of them are from France, while GeT_RiGhT is from Sweden.
+🎮^^^iM;device;dupreeh;Xyp9x^Троє з них грали у золотому складі Astralis, що виграв три мажори (2018–2019), а iM там не грав.~Three of them played for the golden Astralis lineup that won three Majors (2018–2019), while iM did not.
+🎮^^^TaZ;fer;TACO;fnx^Троє з них грали у бразильському складі, що виграв мажори 2016 року (Luminosity / SK), а TaZ там не грав.~Three of them played for the Brazilian lineup that won the 2016 Majors (Luminosity / SK), while TaZ did not.
+🎮^^^Aleksib;coldzera;boltz;HEN1^Троє з них родом з Бразилії, а Aleksib — з Фінляндії.~Three of them are from Brazil, while Aleksib is from Finland.
+🎮^^^apEX;f0rest;KRIMZ;Brollan^Троє з них родом зі Швеції, а apEX — з Франції.~Three of them are from Sweden, while apEX is from France.
+🎮^^^tarik;FalleN;fer;coldzera^Троє з них грали у бразильському складі, що виграв мажори 2016 року (Luminosity / SK), а tarik там не грав.~Three of them played for the Brazilian lineup that won the 2016 Majors (Luminosity / SK), while tarik did not.
+🎮^^^f0rest;apEX;B1ad3;TaZ^Троє з них — ігрові лідери (капітани), а f0rest не капітан.~Three of them are in-game leaders (captains), while f0rest is not.
+🎮^^^w0nderful;KSCERATO;chelo;LUCAS1^Троє з них родом з Бразилії, а w0nderful — з України.~Three of them are from Brazil, while w0nderful is from Ukraine.
+🎮^^^blameF;s1mple;Edward;B1ad3^Троє з них родом з України, а blameF — з Данії.~Three of them are from Ukraine, while blameF is from Denmark.
+🎮^^^ropz;FalleN;boltz;felps^Троє з них родом з Бразилії, а ropz — з Естонії.~Three of them are from Brazil, while ropz is from Estonia.
+🎮^^^b1t;ZywOo;kennyS;broky^Троє з них — відомі снайпери (AWPer), а b1t грає іншу роль.~Three of them are famous AWPers, while b1t plays a different role.
+🎮^^^YEKINDAR;GeT_RiGhT;Xizt;flusha^Троє з них родом зі Швеції, а YEKINDAR — з Латвії.~Three of them are from Sweden, while YEKINDAR is from Latvia.
+🎮^^^Aleksib;dupreeh;Xyp9x;Magisk^Троє з них грали у золотому складі Astralis, що виграв три мажори (2018–2019), а Aleksib там не грав.~Three of them played for the golden Astralis lineup that won three Majors (2018–2019), while Aleksib did not.
+🎮^^^Xizt;FalleN;fer;fnx^Троє з них грали у бразильському складі, що виграв мажори 2016 року (Luminosity / SK), а Xizt там не грав.~Three of them played for the Brazilian lineup that won the 2016 Majors (Luminosity / SK), while Xizt did not.
+🎮^^^bodyy;b1t;Zeus;B1ad3^Троє з них родом з України, а bodyy — з Франції.~Three of them are from Ukraine, while bodyy is from France.
+🎮^^^Happy;device;dupreeh;jabbi^Троє з них родом з Данії, а Happy — з Франції.~Three of them are from Denmark, while Happy is from France.
+🎮^^^friberg;FalleN;coldzera;fnx^Троє з них грали у бразильському складі, що виграв мажори 2016 року (Luminosity / SK), а friberg там не грав.~Three of them played for the Brazilian lineup that won the 2016 Majors (Luminosity / SK), while friberg did not.
+🎮^^^chelo;karrigan;ropz;broky^Троє з них грали у FaZe Clan у 2022 році, а chelo там не грав.~Three of them played for FaZe Clan in 2022, while chelo did not.
+🎮^^^Zeus;FalleN;coldzera;TACO^Троє з них грали у бразильському складі, що виграв мажори 2016 року (Luminosity / SK), а Zeus там не грав.~Three of them played for the Brazilian lineup that won the 2016 Majors (Luminosity / SK), while Zeus did not.
+🎮^^^friberg;autimatic;n0thing;nitr0^Троє з них родом зі США, а friberg — зі Швеції.~Three of them are from the USA, while friberg is from Sweden.
+🎮^^^HEN1;gla1ve;stavn;jabbi^Троє з них родом з Данії, а HEN1 — з Бразилії.~Three of them are from Denmark, while HEN1 is from Brazil.
+🎮^^^NiKo;kennyS;bodyy;shox^Троє з них родом з Франції, а NiKo — з Боснії.~Three of them are from France, while NiKo is from Bosnia.
+🎮^^^JW;Xyp9x;karrigan;k0nfig^Троє з них родом з Данії, а JW — зі Швеції.~Three of them are from Denmark, while JW is from Sweden.
+🎮^^^Twistzz;apEX;karrigan;TaZ^Троє з них — ігрові лідери (капітани), а Twistzz не капітан.~Three of them are in-game leaders (captains), while Twistzz is not.
+🎮^^^GeT_RiGhT;ZywOo;s1mple;broky^Троє з них — відомі снайпери (AWPer), а GeT_RiGhT грає іншу роль.~Three of them are famous AWPers, while GeT_RiGhT plays a different role.
+🎮^^^Xizt;fer;boltz;HEN1^Троє з них родом з Бразилії, а Xizt — зі Швеції.~Three of them are from Brazil, while Xizt is from Sweden.
+🎮^^^s1mple;GeT_RiGhT;flusha;REZ^Троє з них родом зі Швеції, а s1mple — з України.~Three of them are from Sweden, while s1mple is from Ukraine.
+🎮^^^w0nderful;dupreeh;gla1ve;Magisk^Троє з них грали у золотому складі Astralis, що виграв три мажори (2018–2019), а w0nderful там не грав.~Three of them played for the golden Astralis lineup that won three Majors (2018–2019), while w0nderful did not.
+🎮^^^flusha;Stewie2K;Skadoodle;n0thing^Троє з них родом зі США, а flusha — зі Швеції.~Three of them are from the USA, while flusha is from Sweden.
+🎮^^^ropz;ZywOo;kennyS;broky^Троє з них — відомі снайпери (AWPer), а ropz грає іншу роль.~Three of them are famous AWPers, while ropz plays a different role.
+🎮^^^n0thing;device;gla1ve;stavn^Троє з них родом з Данії, а n0thing — зі США.~Three of them are from Denmark, while n0thing is from the USA.
+🎮^^^gla1ve;s1mple;kennyS;broky^Троє з них — відомі снайпери (AWPer), а gla1ve грає іншу роль.~Three of them are famous AWPers, while gla1ve plays a different role.
+🎮^^^olofmeister;EliGE;tarik;n0thing^Троє з них родом зі США, а olofmeister — зі Швеції.~Three of them are from the USA, while olofmeister is from Sweden.
+🎮^^^Edward;coldzera;TACO;fnx^Троє з них грали у бразильському складі, що виграв мажори 2016 року (Luminosity / SK), а Edward там не грав.~Three of them played for the Brazilian lineup that won the 2016 Majors (Luminosity / SK), while Edward did not.
+🎮^^^YEKINDAR;dupreeh;Xyp9x;gla1ve^Троє з них грали у золотому складі Astralis, що виграв три мажори (2018–2019), а YEKINDAR там не грав.~Three of them played for the golden Astralis lineup that won three Majors (2018–2019), while YEKINDAR did not.
+🎮^^^karrigan;Snax;pashaBiceps;NEO^Троє з них родом з Польщі, а karrigan — з Данії.~Three of them are from Poland, while karrigan is from Denmark.
+🎮^^^kennyS;FalleN;fnx;boltz^Троє з них родом з Бразилії, а kennyS — з Франції.~Three of them are from Brazil, while kennyS is from France.
+🎮^^^f0rest;jL;iM;w0nderful^Троє з них грали у NAVI, яка виграла Major у Копенгагені 2024, а f0rest там не грав.~Three of them played for NAVI, the champions of the Copenhagen Major 2024, while f0rest did not.
+🎮^^^Happy;fer;arT;HEN1^Троє з них родом з Бразилії, а Happy — з Франції.~Three of them are from Brazil, while Happy is from France.
+🎮^^^olofmeister;Zeus;B1ad3;TaZ^Троє з них — ігрові лідери (капітани), а olofmeister не капітан.~Three of them are in-game leaders (captains), while olofmeister is not.
+🎮^^^Magisk;flusha;KRIMZ;Brollan^Троє з них родом зі Швеції, а Magisk — з Данії.~Three of them are from Sweden, while Magisk is from Denmark.
+🎮^^^iM;EliGE;Stewie2K;tarik^Троє з них родом зі США, а iM — з Румунії.~Three of them are from the USA, while iM is from Romania.
+🎮^^^f0rest;karrigan;Twistzz;broky^Троє з них грали у FaZe Clan у 2022 році, а f0rest там не грав.~Three of them played for FaZe Clan in 2022, while f0rest did not.
+🎮^^^chelo;rain;jkaem;hallzerk^Троє з них родом з Норвегії, а chelo — з Бразилії.~Three of them are from Norway, while chelo is from Brazil.
+🎮^^^iM;allu;sergej;Aleksib^Троє з них родом з Фінляндії, а iM — з Румунії.~Three of them are from Finland, while iM is from Romania.
+🎮^^^NAF;apEX;SmithZz;KioShiMa^Троє з них родом з Франції, а NAF — з Канади.~Three of them are from France, while NAF is from Canada.
+🎮^^^B1ad3;ZywOo;apEX;Happy^Троє з них родом з Франції, а B1ad3 — з України.~Three of them are from France, while B1ad3 is from Ukraine.
+🎮^^^nitr0;Xyp9x;Magisk;karrigan^Троє з них родом з Данії, а nitr0 — зі США.~Three of them are from Denmark, while nitr0 is from the USA.
+🎮^^^k0nfig;EliGE;autimatic;Skadoodle^Троє з них родом зі США, а k0nfig — з Данії.~Three of them are from the USA, while k0nfig is from Denmark.
+🎮^^^huNter-;karrigan;ropz;Twistzz^Троє з них грали у FaZe Clan у 2022 році, а huNter- там не грав.~Three of them played for FaZe Clan in 2022, while huNter- did not.
+🎮^^^s1mple;ZywOo;ropz;apEX^Троє з них виграли BLAST.tv Austin Major 2025 у складі Team Vitality, а s1mple там не грав.~Three of them won the BLAST.tv Austin Major 2025 with Team Vitality, while s1mple did not.
+🎮^^^b1t;malbsMd;NiKo;huNter-^Троє з них грали разом за G2 Esports у 2024 році, а b1t — гравець NAVI.~Three of them played together for G2 Esports in 2024, while b1t is a NAVI player.
+🎮^^^ZywOo;siuhy;torzsi;xertioN^Троє з них виступали за MOUZ у 2024 році, а ZywOo грає за Vitality.~Three of them played for MOUZ in 2024, while ZywOo plays for Vitality.
+🎮^^^karrigan;s1mple;w0nderful;torzsi^Троє з них — основні снайпери (AWPer), а karrigan — капітан-ріфлер.~Three of them are main AWPers, while karrigan is an in-game leader rifler.
+🎮^^^NiKo;s1mple;ZywOo;coldzera^Троє з них ставали гравцями року №1 за версією HLTV двічі або більше, а NiKo ніколи не був №1.~Three of them were named HLTV Player of the Year #1 two or more times, while NiKo has never been #1.
+🎮^^^b1t;s1mple;ZywOo;olofmeister^Троє з них отримували медаль MVP на мейджорі, а b1t на мейджорах MVP не брав.~Three of them have won a Major MVP medal, while b1t has not won a Major MVP.
+🎮^^^apEX;s1mple;ZywOo;coldzera^Троє з них ставали гравцями року №1 за версією HLTV, а apEX — ні.~Three of them were named HLTV Player of the Year #1, while apEX was not.
+🎮^^^GuardiaN;KSCERATO;yuurih;FalleN^Троє з них грали разом у бразильському складі FURIA, а GuardiaN — ні.~Three of them played together on the Brazilian FURIA roster, while GuardiaN did not.
+🎮^^^frozen;Magisk;dupreeh;gla1ve^Троє з них виграли 4 або більше мейджорів з CS, а frozen — жодного.~Three of them have won 4 or more CS Majors, while frozen has won none.
+🎮^^^rain;flameZ;Spinx;mezii^Троє з них грали за Team Vitality у 2024 році, а rain — гравець FaZe Clan.~Three of them played for Team Vitality in 2024, while rain is a FaZe Clan player.
+🎮^^^Twistzz;EliGE;NAF;Stewie2K^Троє з них виграли лише один Intel Grand Slam, а Twistzz — єдиний серед них дворазовий володар титулу.~Three of them won only one Intel Grand Slam, while Twistzz is the only two-time winner among them.
+🎮^^^jL;Senzu;Techno4K;bLitz^Троє з них представляють монгольську команду The MongolZ, а jL — гравець NAVI з Литви.~Three of them represent the Mongolian team The MongolZ, while jL is a NAVI player from Lithuania.
+🎮^^^w0nderful;headtr1ck;npl;b1t^Троє з них є вихованцями академії NAVI Junior, а w0nderful прийшов у NAVI з інших клубів.~Three of them are graduates of the NAVI Junior academy, while w0nderful joined NAVI from other clubs.
+🎮^^^malbsMd;Snax;huNter-;NiKo^Троє з них родом з Європи, а malbsMd — з Гватемали (Центральна Америка).~Three of them are from Europe, while malbsMd is from Guatemala.
+🎮^^^Brollan;siuhy;Jimpphat;torzsi^Троє з них виступали за академічний склад MOUZ NXT, а Brollan одразу прийшов в основу.~Three of them played for the MOUZ NXT academy roster, while Brollan joined the main squad directly.
+🎮^^^s1mple;karrigan;dupreeh;apEX^Троє з них відвідали всі 19 мейджорів епохи CS:GO (2013–2023), а s1mple пропустив перші турніри.~Three of them attended all 19 CS:GO Majors (2013–2023), while s1mple missed the early ones.
+🎮^^^ZywOo;dupreeh;gla1ve;Magisk^Троє з них виграли 4 або більше мейджорів з Counter-Strike, а ZywOo має менше титулів.~Three of them have won 4 or more Counter-Strike Majors, while ZywOo has fewer.
+🎮^^^b1t;ropz;Twistzz;karrigan^Троє з них виграли Intel Grand Slam Season 4 разом у складі FaZe Clan, а b1t вигравав Grand Slam у складі NAVI.~Three of them won Intel Grand Slam Season 4 together with FaZe Clan, while b1t won it with NAVI.
+🎮^^^s1mple;AdreN;Dosia;Hobbit^Троє з них виграли PGL Major Kraków 2017 у складі Gambit Esports, а s1mple там не грав.~Three of them won PGL Major Kraków 2017 with Gambit Esports, while s1mple did not.
+🎮^^^s1mple;tarik;Stewie2K;autimatic^Троє з них виграли ELEAGUE Major Boston 2018 у складі Cloud9, а s1mple там не грав.~Three of them won ELEAGUE Major Boston 2018 with Cloud9, while s1mple did not.
+🎮^^^Twistzz;EliGE;nitr0;Hiko^Троє з них вийшли у фінал ESL One Cologne 2016 у складі Team Liquid разом із s1mple, а Twistzz приєднався пізніше.~Three of them reached the ESL One Cologne 2016 final with Team Liquid alongside s1mple, while Twistzz joined later.
+🎮^^^ZywOo;ropz;broky;frozen^Троє з них у різні роки виступали за MOUZ, а ZywOo грав лише за французькі та міжнародні склади Vitality.~Three of them played for MOUZ in different eras, while ZywOo has only played for Vitality.
+🎮^^^broky;NiKo;karrigan;GuardiaN^Троє з них грали за FaZe Clan у фіналі ELEAGUE Major Boston 2018, а broky приєднався до команди пізніше.~Three of them played for FaZe Clan in the ELEAGUE Major Boston 2018 final, while broky joined the team later.
+🎮^^^KSCERATO;FalleN;fer;coldzera^Троє з них виграли два мейджори поспіль у 2016 році (MLG Columbus та ESL One Cologne), а KSCERATO ще не дебютував на тір-1.~Three of them won back-to-back Majors in 2016 (MLG Columbus and ESL One Cologne), while KSCERATO had not debuted at tier-1 yet.
+🎮^^^device;s1mple;ZywOo;coldzera^Троє з них ставали гравцем року №1 за версією HLTV, а device двічі посідав 2-ге місце, але жодного разу не був №1.~Three of them were named HLTV Player of the Year #1, while device finished 2nd twice without ever reaching #1.
+🎮^^^Snax;pronax;flusha;JW^Троє з них виграли три мейджори у золотому складі Fnatic (2013–2015), а Snax — чемпіон мейджору у складі Virtus.pro.~Three of them won three Majors with the golden Fnatic lineup (2013–2015), while Snax won his Major with Virtus.pro.
+🎮^^^f0rest;Shroud;Skadoodle;n0thing^Троє з них виступали за північноамериканський склад Cloud9, а f0rest — легенда шведського CS (Fnatic / NiP).~Three of them played for North American Cloud9, while f0rest is a Swedish CS legend (Fnatic / NiP).
+🎮^^^kennyS;Kjaerbye;Magisk;gla1ve^Троє з них вигравали мейджори у складі Astralis, а kennyS виграв DreamHack Open Cluj-Napoca 2015 з Team EnVyUs.~Three of them won Majors with Astralis, while kennyS won DreamHack Open Cluj-Napoca 2015 with Team EnVyUs.
+🎮^^^GuardiaN;GeT_RiGhT;f0rest;friberg^Троє з них були частиною легендарної п'ятірки Ninjas in Pyjamas (стрік 87–0), а GuardiaN грав за NAVI та FaZe.~Three of them were part of the legendary Ninjas in Pyjamas lineup (87–0 streak), while GuardiaN played for NAVI and FaZe.
+🎮^^^cadiaN;stavn;jabbi;TeSeS^Троє з них перейшли з HEROIC до Astralis або Team Falcons, тоді як cadiaN спочатку перейшов у Team Liquid.~Three of them moved from HEROIC to Astralis or Falcons, whereas cadiaN initially moved to Team Liquid.
+🎮^^^jL;Senzu;910;mzinho^Троє з них — гравці монгольської команди The MongolZ, а jL — литовський ріфлер.~Three of them are players of the Mongolian team The MongolZ, while jL is a Lithuanian rifler.
+🎮^^^Twistzz;insani;biguzera;dumau^Троє з них — бразильські гравці (MIBR / paiN / Legacy), а Twistzz — канадець.~Three of them are Brazilian players (MIBR / paiN / Legacy), while Twistzz is Canadian.
+🎮^^^b1t;Nertz;Spinx;flameZ^Троє з них родом з Ізраїлю, а b1t — з України.~Three of them are from Israel, while b1t is from Ukraine.
+🎮^^^YEKINDAR;Woro2k;sdy;DemQQ^Троє з них родом з України, а YEKINDAR — з Латвії.~Three of them are from Ukraine, while YEKINDAR is from Latvia.
+🎮^^^rain;ISSAA;BOROS;malbsMd^Троє з них родом з Близького Сходу та Центральної Америки (Йорданія та Гватемала), а rain — норвежець.~Three of them hail from Jordan and Guatemala, while rain is Norwegian.
+🎮^^^w0nderful;XANTARES;Wicadia;woxic^Троє з них — зірки турецької сцени (Eternal Fire / Aurora), а w0nderful — українець.~Three of them are Turkish CS stars (Eternal Fire / Aurora), while w0nderful is Ukrainian.
+🎮^^^Brollan;Aleksib;sergej;Jimpphat^Троє з них родом з Фінляндії (зокрема брати sergej та Jimpphat), а Brollan — швед.~Three of them are from Finland (including brothers sergej and Jimpphat), while Brollan is Swedish.
+🎮^^^NiKo;huNter-;nexa;LETN1^Троє з них родом із Сербії, а NiKo — з Боснії і Герцеговини (хоча він двоюрідний брат huNter-).~Three of them are from Serbia, while NiKo is from Bosnia and Herzegovina (despite being huNter-'s cousin).
+🎮^^^frozen;oskar;styko;Zero^Троє з них у різний час грали у складі HellRaisers, а frozen ніколи не виступав за цей тег.~Three of them played for HellRaisers at various points, while frozen never played under that banner.
+🎮^^^dupreeh;Kjaerbye;apEX;NBK-^Троє з них виграли свій перший мейджор у складі французької команди (LDLC або EnVyUs), а dupreeh — лише у складі Astralis та Vitality.~Three of them won their first Major with a French roster (LDLC or EnVyUs), while dupreeh won his Majors with Astralis and Vitality.
+🎮^^^f0rest;Maikelele;allu;pyth^Троє з них у різні роки (2014–2016) ротувалися на позиції п'ятого гравця в Ninjas in Pyjamas, а f0rest був незмінним гравцем основи.~Three of them rotated as NiP's fifth player between 2014 and 2016, while f0rest was a permanent core member.
+🎮^^^apEX;s1mple;device;ZywOo^Троє з них отримали понад 15 медалей MVP від HLTV за кар'єру, а apEX — капітан без такої кількості особистих MVP.~Three of them have earned over 15 HLTV MVP medals in their careers, while apEX is an IGL without that individual MVP tally.
+🎮^^^s1mple;coldzera;olofmeister;Kjaerbye^Троє з них ставали MVP мейджорів у 2015–2017 роках, а s1mple свій MVP мейджору здобув у 2021 році.~Three of them won Major MVPs between 2015 and 2017, while s1mple won his Major MVP in 2021.
+🎮^^^s1mple;B1ad3;zonic;XTQZZZ^Троє з них — відомі тренери, а s1mple — гравець.~Three of them are famous coaches, while s1mple is a player.
+🎮^^^zonic;B1ad3;Kane;lmbt^Троє з них родом з України, а zonic — з Данії.~Three of them are from Ukraine, while zonic is from Denmark.
+🎮^^^TaZ;zonic;B1ad3;dastan^Троє з них вигравали мейджор як тренери, а TaZ вигравав мейджори лише як гравець.~Three of them won a Major as coaches, while TaZ won Majors only as a player.
+🎮^^^NiKo;TaZ;NEO;B1ad3^Троє з них стали тренерами топ-команд після кар'єри гравця, а NiKo досі виступає як гравець.~Three of them became top-team coaches after retiring as players, while NiKo is still an active player.
+🎮^^^B1ad3;zonic;XTQZZZ;MaLeK^Троє з них родом із Західної Європи (Данія та Франція), а B1ad3 — з України.~Three of them are from Western Europe (Denmark and France), while B1ad3 is from Ukraine.
+🎮^^^zews;zonic;RobbaN;ave^Троє з них — тренери зі Скандинавії (Данія та Швеція), а zews — з Бразилії.~Three of them are coaches from Scandinavia (Denmark and Sweden), while zews is from Brazil.
+🎮^^^RobbaN;B1ad3;Kane;Starix^Троє з них у різні роки тренували Natus Vincere, а RobbaN був тренером FaZe Clan.~Three of them coached Natus Vincere in different eras, while RobbaN coached FaZe Clan.
+🎮^^^THREAT;B1ad3;b1t;s1mple^Троє з них виграли PGL Major Stockholm 2021 у складі NAVI (як гравці чи тренер), а THREAT там не був.~Three of them won PGL Major Stockholm 2021 with NAVI, while THREAT was not part of it.
+🎮^^^B1ad3;zonic;gla1ve;dupreeh^Троє з них виграли чотири мейджори разом у золотому складі Astralis, а B1ad3 — тренер NAVI.~Three of them won four Majors together in the golden Astralis lineup, while B1ad3 is NAVI's coach.
+🎮^^^sycrone;zonic;B1ad3;XTQZZZ^Троє з них перемагали на мейджорах як тренери, а sycrone ще не вигравав мейджор.~Three of them won Majors as coaches, while sycrone has not won a Major yet.
+🎮^^^zonic;TaZ;Swani;XTQZZZ^Троє з них тренували G2 Esports, а zonic тренував Astralis, Vitality та Falcons.~Three of them coached G2 Esports, while zonic coached Astralis, Vitality, and Falcons.
+🎮^^^ash;B1ad3;dastan;zonic^Троє з них тренували команди, що брали титул чемпіонів мейджору, а ash виводив GamerLegion у фінал, але не виграв.~Three of them coached Major-winning squads, while ash reached a Major final with GamerLegion without winning it.
+🎮^^^Kuben;zonic;XTQZZZ;saw^Троє з них родом із Західної та Північної Європи (Данія, Франція, Фінляндія), а Kuben — з Польщі.~Three of them are from Western and Northern Europe (Denmark, France, Finland), while Kuben is from Poland.
+🎮^^^karrigan;sycrone;ash;saw^Троє з них — відомі тренери топ-команд CS2, а karrigan — діючий гравець і капітан.~Three of them are well-known CS2 head coaches, while karrigan is an active player and IGL.
+🎮^^^guerri;zonic;RobbaN;THREAT^Троє з них — європейські тренери, а guerri — багаторічний тренер бразильської FURIA.~Three of them are European coaches, while guerri is the longtime coach of Brazilian team FURIA.
+🎮^^^zonic;FalleN;zews;guerri^Троє з них родом з Бразилії, а zonic — з Данії.~Three of them are from Brazil, while zonic is from Denmark.
+🎮^^^XTQZZZ;apEX;ZywOo;mezii^Троє з них підняли кубок BLAST.tv Austin Major 2025 як гравці Team Vitality, а XTQZZZ був їхнім тренером.~Three of them lifted the BLAST.tv Austin Major 2025 trophy as Team Vitality players, while XTQZZZ was their coach.
+🎮^^^B1ad3;jL;iM;Aleksib^Троє з них виграли PGL Major Copenhagen 2024 як гравці NAVI, а B1ad3 був тренером цієї команди.~Three of them won PGL Major Copenhagen 2024 as NAVI players, while B1ad3 was the team's coach.
+🎮^^^zonic;XTQZZZ;MaLeK;enkay J^Троє з них у різні роки очолювали французьку Team Vitality, а enkay J працював тренером у німецьких командах (BIG / Alternate aTTaX).~Three of them coached Team Vitality in different eras, while enkay J coached German teams like BIG.
+🎮^^^B1ad3;lmbt;Starix;Johnta^Троє з них тренували закордонні чи міжнародні команди (HellRaisers, MOUZ, Tyloo тощо), а Starix працював переважно зі складами зі Східної Європи.~Three of them coached international or Asian rosters (MOUZ, Tyloo, etc.), while Starix coached Eastern European lineups.
+🎮^^^dastan;Jame;Qikert;buster^Троє з них виграли IEM Rio Major 2022 як гравці Outsiders, а dastan був тренером цього складу.~Three of them won IEM Rio Major 2022 as Outsiders players, while dastan was the team's coach.
+🎮^^^zews;FalleN;fer;coldzera^Троє з них виграли MLG Columbus 2016 і ESL One Cologne 2016 як гравці Luminosity/SK, а zews був їхнім тренером.~Three of them won MLG Columbus 2016 and ESL One Cologne 2016 as Luminosity/SK players, while zews was their coach.
+🎮^^^cArn;JW;flusha;pronax^Троє з них виграли перший мейджор DreamHack Winter 2013 як гравці Fnatic, а cArn був директором клубу та легендою CS 1.6.~Three of them won the first Major at DreamHack Winter 2013 as Fnatic players, while cArn was the club's gaming director and a CS 1.6 legend.

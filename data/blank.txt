@@ -1,0 +1,67 @@
+# «Пропущене слово». Формат рядка: іконка^фраза UK^фраза EN^правильне~EN;неправильне~EN;неправильне~EN;неправильне~EN
+# Правильний варіант ЗАВЖДИ перший, у грі варіанти перемішуються. Пропуск у фразі позначається ___
+## m
+📜^Доповни прислів’я: «Без труда нема ___».^Complete the proverb: “No pain, no ___.”^плода~gain;відпочинку~rest;пригод~luck;кави~coffee
+📜^Доповни прислів’я: «Тихіше їдеш — ___ будеш».^Complete the proverb: “Slow and steady wins the ___.”^далі~race;швидше~road;вище~hill;раніше~city
+📜^Доповни прислів’я: «Друзі пізнаються в ___».^Complete the proverb: “A friend in ___ is a friend indeed.”^біді~need;школі~school;магазині~shop;відпустці~holiday
+📜^Доповни прислів’я: «Одна ластівка весни не ___».^Complete the proverb: “One swallow does not make a ___.”^робить~summer;співає~winter;рахує~spring;бачить~autumn
+📜^Доповни прислів’я: «Сім разів відміряй, один раз ___».^Complete the proverb: “Look before you ___.”^відріж~leap;засмій~eat;забудь~sleep;заспівай~sing
+📜^Доповни прислів’я: «Не все те ___, що блищить».^Complete the proverb: “All that glitters is not ___.”^золото~gold;срібло~silver;залізо~iron;скло~glass
+📜^Доповни прислів’я: «___ від яблуні недалеко падає».^Complete the proverb: “The apple doesn’t fall far from the ___.”^Яблуко~tree;Груша~bush;Горіх~house;Слива~river
+📜^Доповни прислів’я: «Слово — срібло, мовчання — ___».^Complete the proverb: “Silence is ___.”^золото~golden;бронза~silver;залізо~bronze;мідь~iron
+📜^Доповни прислів’я: «Бог любить ___».^Complete the proverb: “Third time’s the ___.”^трійцю~charm;четвірку~dream;парочку~lesson;сімку~trick
+📜^Доповни прислів’я: «Око за око, зуб за ___».^Complete the proverb: “An eye for an eye, a tooth for a ___.”^зуб~tooth;ніс~nose;вухо~ear;палець~finger
+📜^Доповни прислів’я: «Що посієш, те й ___».^Complete the proverb: “You reap what you ___.”^пожнеш~sow;з’їси~eat;купиш~buy;знайдеш~find
+📜^Доповни прислів’я: «Краще пізно, ніж ___».^Complete the proverb: “Better late than ___.”^ніколи~never;зарано~early;завтра~tomorrow;вчасно~ever
+📜^Доповни прислів’я: «Дарованому коневі в зуби не ___».^Complete the proverb: “Don’t look a gift horse in the ___.”^дивляться~mouth;лізуть~eye;плюють~ear;стукають~hoof
+📜^Доповни прислів’я: «Курчат по осені ___».^Complete the proverb: “Don’t count your chickens before they ___.”^лічать~hatch;їдять~fly;продають~run;годують~sing
+📜^Доповни прислів’я: «Не рубай гілку, на якій ___».^Complete the proverb: “Don’t cut the branch you’re ___ on.”^сидиш~sitting;співаєш~singing;їси~eating;граєш~playing
+📜^Доповни прислів’я: «Голод — не ___».^Complete the proverb: “Hunger is the best ___.”^тітка~sauce;мама~friend;друг~doctor;сват~dream
+📜^Доповни прислів’я: «Хто рано встає, тому Бог ___».^Complete the proverb: “The early bird catches the ___.”^дає~worm;карає~fish;шкодить~cat;спить~mouse
+📜^Доповни прислів’я: «Немає диму без ___».^Complete the proverb: “Where there’s smoke, there’s ___.”^вогню~fire;води~water;вітру~wind;хмар~clouds
+📜^Доповни прислів’я: «Усе добре, що добре ___».^Complete the proverb: “All’s well that ends ___.”^закінчується~well;починається~badly;пахне~early;лунає~late
+📜^Доповни прислів’я: «Рука руку ___».^Complete the proverb: “You scratch my back, I’ll scratch ___.”^миє~yours;гріє~mine;б’є~theirs;годує~hers
+📜^Доповни прислів’я: «Як аукнеться, так і ___».^Complete the proverb: “What goes around ___ around.”^відгукнеться~comes;обернеться~goes;знайдеться~flies;почується~turns
+📜^Доповни прислів’я: «Гуртом і батька ___ бити».^Complete the proverb: “Many hands make light ___.”^добре~work;страшно~noise;шкода~mess;лячно~trouble
+📜^Доповни прислів’я: «Краще синиця в руках, ніж журавель у ___».^Complete the proverb: “A bird in the hand is worth two in the ___.”^небі~bush;полі~sky;хмарах~tree;лісі~sea
+📜^Доповни прислів’я: «Поспішиш — людей ___».^Complete the proverb: “Haste makes ___.”^насмішиш~waste;налякаєш~speed;здивуєш~luck;втомиш~profit
+📜^Доповни прислів’я: «Скажи мені, хто твій ___, і я скажу, хто ти».^Complete the proverb: “A man is known by the company he ___.”^друг~keeps;сусід~owns;начальник~buys;кіт~sells
+📜^Доповни прислів’я: «Знання — ___».^Complete the proverb: “Knowledge is ___.”^сила~power;тягар~burden;сон~sleep;пісок~sand
+📜^Доповни прислів’я: «За двома зайцями поженешся — жодного не ___».^Complete the proverb: “If you chase two rabbits, you will catch ___.”^впіймаєш~neither;побачиш~both;з’їси~one;злякаєш~many
+📜^Доповни прислів’я: «Одна голова добре, а дві ___».^Complete the proverb: “Two heads are better than ___.”^краще~one;гірше~none;довше~ten;тихіше~four
+📜^Доповни прислів’я: «Тримай друзів близько, а ворогів ще ___».^Complete the saying: “Keep your friends close, and your enemies ___.”^ближче~closer;далі~farther;довше~hidden;глибше~quiet
+📜^Доповни прислів’я: «Мудрий вчиться на чужих ___».^Complete the proverb: “A wise man learns from the ___ of others.”^помилках~mistakes;подарунках~gifts;словах~words;казках~stories
+📜^Доповни прислів’я: «Як ти до людей, так і люди до ___».^Complete the saying: “Do unto others as you would have them do unto ___.”^тебе~you;мене~me;нас~us;них~them
+📜^Доповни вислів: «Перо сильніше за ___».^Complete the saying: “The pen is mightier than the ___.”^меч~sword;щит~shield;лук~arrow;спис~spear
+📜^Доповни прислів’я: «Не відкладай на завтра те, що можна зробити ___».^Complete the proverb: “Don’t put off until tomorrow what you can do ___.”^сьогодні~today;вчора~yesterday;завтра~tomorrow;вночі~tonight
+📜^Доповни прислів’я: «Мовчання — знак ___».^Complete the proverb: “Silence gives ___.”^згоди~consent;слави~fame;болю~pain;страху~fear
+📜^Доповни прислів’я: «Сила — в ___».^Complete the saying: “In unity there is ___.”^єдності~strength;самотності~silence;ліні~sleep;хитрості~cunning
+## h
+🎮^Доповни цитату з гри Portal: «The cake is a ___.»^Complete the quote from Portal: “The cake is a ___.”^lie;trap;fake;gift
+🎮^Доповни цитату з гри Skyrim: «I used to be an adventurer like you, then I took an arrow to the ___.»^Complete the quote from Skyrim: “I used to be an adventurer like you, then I took an arrow to the ___.”^knee;head;heart;foot
+🎮^Доповни цитату з гри The Legend of Zelda: «It’s dangerous to go alone! Take ___.»^Complete the quote from The Legend of Zelda: “It’s dangerous to go alone! Take ___.”^this;that;me;it
+🎮^Доповни цитату з гри Fallout: «War. War never ___.»^Complete the quote from Fallout: “War. War never ___.”^changes;ends;sleeps;dies
+🎮^Доповни цитату з гри BioShock: «Would you ___?»^Complete the quote from BioShock: “Would you ___?”^kindly;please;listen;stay
+🎮^Доповни цитату з гри Super Mario: «It’s-a me, ___!»^Complete the quote from Super Mario: “It’s-a me, ___!”^Mario;Luigi;Bowser;Toad
+🎮^Доповни слоган Pokémon: «Gotta catch ’em ___!»^Complete the Pokémon slogan: “Gotta catch ’em ___!”^all;fast;now;first
+🎮^Доповни крик із Counter-Strike: «Fire in the ___!»^Complete the callout from Counter-Strike: “Fire in the ___!”^hole;sky;box;hall
+🎮^Доповни вигук із Dark Souls: «Praise the ___!»^Complete the shout from Dark Souls: “Praise the ___!”^Sun;Moon;Fire;Lord
+🎮^Доповни фразу з Minecraft: «Creeper? Aw ___.»^Complete the Minecraft line: “Creeper? Aw ___.”^man;no;shucks;gosh
+🎮^Доповни фразу з Overwatch: «Heroes never ___.»^Complete the Overwatch line: “Heroes never ___.”^die;sleep;run;lose
+🎮^Доповни фразу з Half-Life: «Rise and ___, Mr. Freeman.»^Complete the Half-Life line: “Rise and ___, Mr. Freeman.”^shine;fight;play;run
+🎮^Доповни фразу з Call of Duty: «Press F to pay ___.»^Complete the line from Call of Duty: “Press F to pay ___.”^respects;money;attention;rent
+🎮^Доповни фразу з Star Fox: «Do a barrel ___!»^Complete the line from Star Fox: “Do a barrel ___!”^roll;jump;flip;spin
+🎮^Доповни фразу з Warcraft: «Work, ___.»^Complete the Warcraft line: “Work, ___.”^work;walk;wait;war
+🎮^Доповни фразу з гри Fortnite: «Victory ___!»^Complete the line from Fortnite: “Victory ___!”^Royale;Crown;Dance;Run
+🎮^Доповни фразу з Among Us: «Red is ___.»^Complete the Among Us meme: “Red is ___.”^sus;dead;safe;blue
+🎮^Доповни фразу з Mass Effect: «I’m Commander Shepard, and this is my favorite ___ on the Citadel.»^Complete the line from Mass Effect: “I’m Commander Shepard, and this is my favorite ___ on the Citadel.”^store;bar;club;ship
+🎮^Доповни фразу з Skyrim: «Fus Ro ___!»^Complete the line from Skyrim: “Fus Ro ___!”^Dah;Dash;Do;Dor
+🎬^Доповни цитату з фільму «Термінатор»: «I’ll be ___.»^Complete the quote from The Terminator: “I’ll be ___.”^back;there;gone;home
+🎬^Доповни цитату з фільму «Зоряні війни»: «May the Force be with ___.»^Complete the quote from Star Wars: “May the Force be with ___.”^you;us;me;them
+🎬^Доповни цитату з фільму «Матриця»: «There is no ___.»^Complete the quote from The Matrix: “There is no ___.”^spoon;door;truth;exit
+🎬^Доповни цитату з фільму «Володар перснів»: «One Ring to rule them ___.»^Complete the quote from The Lord of the Rings: “One Ring to rule them ___.”^all;first;well;now
+🎬^Доповни цитату з фільму «Титанік»: «I’m the king of the ___!»^Complete the quote from Titanic: “I’m the king of the ___!”^world;sea;ship;hill
+🎬^Доповни цитату з мультфільму «Історія іграшок»: «To infinity and ___!»^Complete the quote from Toy Story: “To infinity and ___!”^beyond;back;forward;further
+🎬^Доповни цитату з мультфільму «Шрек»: «Ogres are like ___.»^Complete the quote from Shrek: “Ogres are like ___.”^onions;cakes;stones;swamps
+🎬^Доповни цитату з фільму «Назад у майбутнє»: «Where we’re going, we don’t need ___.»^Complete the quote from Back to the Future: “Where we’re going, we don’t need ___.”^roads;maps;fuel;wheels
+🎬^Доповни цитату з фільму «Форрест Гамп»: «Life is like a box of ___.»^Complete the quote from Forrest Gump: “Life is like a box of ___.”^chocolates;cookies;toys;surprises
